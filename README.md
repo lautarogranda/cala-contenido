@@ -1,0 +1,37 @@
+# cala-contenido
+
+Videos para las redes de Cala (Instagram @somoscala.lat) y el generador que los produce.
+
+## Estructura
+
+- `videos/`: videos finales (1080×1920, 30 fps, H.264). Buffer los toma desde su link público.
+- `generador/engine.py`: motor de animación (texto, barras, anillos, planillas, etc.).
+- `generador/videos.py`: un `vN()` por video, con el guion y los tiempos de cada escena.
+- `generador/fonts/`: Fraunces y Plus Jakarta Sans en versiones estáticas (licencia SIL OFL, incluida).
+
+## Cómo generar un video
+
+Requiere Python 3 con Pillow y ffmpeg.
+
+```bash
+cd generador
+python3 videos.py 7 preview 0 3.2 8.0   # cuadros de prueba en prev/
+python3 videos.py 7 render              # video final en out/
+```
+
+Después copiar el archivo de `out/` a `videos/`.
+
+## Reglas de estilo
+
+- Marca: wordmark "cala." (Fraunces, punto en arcilla), colores Tinta / Arcilla / Papel, texto en Plus Jakarta Sans.
+- Tagline: "Tu plata, con calma." Todo en voseo.
+- Zona segura de anuncios Reels: el texto va entre y = 270 y y = 1248 (sin el 14% de arriba ni el 35% de abajo) y a más de 65 px de los costados.
+- El primer cuadro ya muestra el gancho.
+- Cierre estándar: "Escribinos CALMA por DM" + "Camil y Lautaro".
+
+## Reglas de contenido
+
+- Solo cuidado de la plata y buenas prácticas: ingresos, gastos, ahorro, hábitos.
+- Nunca instrumentos específicos, tasas ni promesas de rendimiento.
+- Los casos de ejemplo son ficticios y lo dicen en pantalla.
+- Los planes y precios salen de somoscala.lat; revisarlos antes de cada video que los mencione.
