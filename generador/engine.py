@@ -1,4 +1,5 @@
 import os, subprocess
+import music
 from PIL import Image, ImageDraw, ImageFont
 
 W, H, FPS = 1080, 1920, 30
@@ -16,15 +17,19 @@ def F(name, size):
 SERIF, SERIF_B = "Fraunces-400", "Fraunces-600"
 SANS_R, SANS, SANS_B = "Jakarta-400", "Jakarta-500", "Jakarta-700"
 
-TINTA = (28, 36, 40)
-ARCILLA = (190, 98, 64)
-PAPEL = (244, 238, 228)
-MUTED = (104, 110, 112)        # secondary text on papel
-PMUTED = (190, 184, 174)       # secondary text on tinta
-TRACK = (231, 223, 209)
-TINTA2 = (58, 68, 72)
-TINTA3 = (92, 102, 106)
-TINTA4 = (126, 134, 136)
+# Paleta oficial (design system de Cala, tokens.json)
+TINTA = (56, 63, 69)           # tinta: texto sobre papel
+TINTAP = (43, 49, 55)          # tinta-profunda: fondos oscuros
+ARCILLA = (181, 139, 115)
+ARCILLA_CL = (220, 201, 186)
+PAPEL = (244, 241, 234)
+HUESO = (251, 250, 246)
+MUTED = (94, 98, 100)          # tinta suavizada: texto secundario sobre papel
+PMUTED = (201, 199, 194)       # papel suavizado: texto secundario sobre tinta-profunda
+TRACK = (231, 225, 213)        # bruma
+TINTA2 = (84, 91, 97)
+TINTA3 = (116, 122, 126)
+TINTA4 = (150, 154, 156)
 
 WARN = []
 
@@ -80,6 +85,9 @@ class Text:
         if x + w > XR + 2 or x < X - 2:
             WARN.append(f"overflow: {''.join(s[0] for s in self.segs)!r} x={x:.0f}..{x+w:.0f}")
         for text, font, col in self.segs:
+            # Manual: arcilla solo en eyebrows (track), cifras y el punto; nunca en palabras de un titulo
+            if col == ARCILLA and not self.track and any(ch.isalpha() for ch in text):
+                col = PAPEL if c.bg == TINTAP else TINTA
             fill = lerp(c.bg, col, a)
             if self.track:
                 for ch in text:
@@ -254,6 +262,7 @@ def wordmark(cx, y, size, t0, fg=TINTA):
 
 class Scene:
     def __init__(self, dur, bg, els, eyebrow=None, head=True, fade_out=True):
+        bg = TINTAP if bg == TINTA else bg   # los fondos oscuros van en tinta-profunda
         self.dur, self.bg, self.fade_out = dur, bg, fade_out
         self.els = (header(bg, eyebrow) if head else []) + els
 
@@ -291,7 +300,7 @@ def render(scenes, outpath, workdir):
     silent = os.path.join(workdir, "joined.mp4")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", silent], check=True)
     tmp = outpath[:-4] + ".part.mp4"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", silent, "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo",
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", silent, "-i", music.track(sum(x.dur for x in scenes), workdir),
                     "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-shortest", "-movflags", "+faststart", tmp], check=True)
     os.replace(tmp, outpath)
 

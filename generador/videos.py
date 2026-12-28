@@ -139,7 +139,7 @@ def v3():
     f = Scene(4.4, PAPEL, [
         wordmark(W / 2, 610, 200, 0.05),
         Text(W / 2, 705, [("Tu plata, con calma.", F(SANS, 50), MUTED)], 0.35, anchor="m"),
-        Pill(W / 2, 875, [("Escribinos ", F(SANS, 48), PAPEL), ("CALMA", F(SANS_B, 48), (232, 168, 140)), (" por DM", F(SANS, 48), PAPEL)], 0.75),
+        Pill(W / 2, 875, [("Escribinos ", F(SANS, 48), PAPEL), ("CALMA", F(SANS_B, 48), ARCILLA_CL), (" por DM", F(SANS, 48), PAPEL)], 0.75),
         T(W / 2, 1020, "y te contamos cómo arrancar.", F(SANS, 44), MUTED, 1.25, anchor="m"),
     ], head=False, fade_out=False)
     return [a, b, c, d, e, f]
@@ -190,7 +190,7 @@ def v4():
         Months(860, 150, 1.4),
     ], head=False)
     c = Scene(4.0, TINTA, [
-        T(X, 520, "FONDO DE EMERGENCIA", F(SANS_B, 30), ARCILLA, 0.05, track=4),
+        T(X, 520, "FONDO DE TRANQUILIDAD", F(SANS_B, 30), ARCILLA, 0.05, track=4),
         T(X, 680, "No es un lujo.", F(SERIF, 104), PAPEL, 0.2),
         T(X, 830, "Es lo que te deja", F(SERIF, 104), PAPEL, 1.1),
         T(X, 955, "dormir tranquilo.", F(SERIF, 104), ARCILLA, 1.3),
@@ -206,14 +206,14 @@ def v4():
     e = Scene(4.6, PAPEL, [
         wordmark(W / 2, 590, 200, 0.05),
         Text(W / 2, 685, [("Tu plata, con calma.", F(SANS, 50), MUTED)], 0.35, anchor="m"),
-        Pill(W / 2, 850, [("Escribinos ", F(SANS, 48), PAPEL), ("CALMA", F(SANS_B, 48), (232, 168, 140)), (" por DM", F(SANS, 48), PAPEL)], 0.75),
+        Pill(W / 2, 850, [("Escribinos ", F(SANS, 48), PAPEL), ("CALMA", F(SANS_B, 48), ARCILLA_CL), (" por DM", F(SANS, 48), PAPEL)], 0.75),
         T(W / 2, 1000, "Camil y Lautaro", F(SANS, 40), MUTED, 1.25, anchor="m"),
     ], head=False, fade_out=False)
     return [a, b, c, d, e]
 
 
 # ---------------- 5. Caso ejemplo: planilla + Índice CALA ----------------
-CARD = (251, 248, 242)
+CARD = HUESO
 
 def money(n):
     return "$" + f"{n:,}".replace(",", ".")
@@ -221,7 +221,8 @@ def money(n):
 
 class Sheet:
     """Planilla de gastos que se completa fila por fila."""
-    def __init__(self, y, rows, t0, step=0.55, rh=72):
+    def __init__(self, y, rows, t0, step=0.55, rh=72, heads=("CATEGORÍA", "MONTO")):
+        self.heads = heads
         self.y, self.rows, self.t0, self.step, self.rh = y, rows, t0, step, rh
 
     def draw(self, c):
@@ -236,7 +237,7 @@ class Sheet:
         bgc = lerp(c.bg, CARD, a)
         d, lx, rx = c.d, X + 40, XR - 40
         hf = F(SANS_B, 24)
-        for txt, xx, anc in (("CATEGORÍA", lx, "ls"), ("MONTO", rx, "rs")):
+        for txt, xx, anc in ((self.heads[0], lx, "ls"), (self.heads[1], rx, "rs")):
             d.text((xx, self.y + 52), txt, font=hf, fill=lerp(bgc, MUTED, a), anchor=anc)
         d.line([(lx, self.y + hh), (rx, self.y + hh)], fill=lerp(bgc, TRACK, a), width=2)
         for i, (label, amount, kind) in enumerate(self.rows):
@@ -248,14 +249,14 @@ class Sheet:
             # fila activa: resaltado tipo celda seleccionada
             active = clamp((c.t - ts) / 0.08) * (1 - clamp((c.t - ts - self.step) / 0.2))
             if active > 0 and kind != "total":
-                d.rectangle([lx - 16, ry + 8, rx + 16, ry + rh - 4], fill=lerp(bgc, (246, 226, 214), active * c.out))
+                d.rectangle([lx - 16, ry + 8, rx + 16, ry + rh - 4], fill=lerp(bgc, ARCILLA_CL, active * c.out))
             under = bgc
             if pa <= .001:
                 continue
-            col = {"row": TINTA, "total": TINTA, "save": ARCILLA}[kind]
+            col = TINTA
             lf = F(SANS_B if kind != "row" else SANS, 40)
             d.text((lx, ry + rh / 2 + 4), label, font=lf, fill=lerp(under, col, pa), anchor="lm")
-            s = money(amount)
+            s = amount if isinstance(amount, str) else money(amount)
             nchar = int(round(len(s) * clamp((c.t - ts - 0.1) / 0.35)))
             if nchar:
                 d.text((rx, ry + rh / 2 + 4), s[:nchar], font=F(SANS_B, 40), fill=lerp(under, col, pa), anchor="rm")
@@ -355,12 +356,12 @@ def v5():
         T(X, 400, "CASO EJEMPLO", F(SANS_B, 30), ARCILLA, -0.6, track=4),
         T(X, 560, "Sofi cobra", F(SERIF, 112), TINTA, -0.6),
         T(X, 690, "$1.800.000", F(SERIF_B, 112), TINTA, -0.6),
-        T(X, 860, "y no llega", F(SERIF, 112), ARCILLA, 0.8),
-        T(X, 990, "a fin de mes.", F(SERIF, 112), ARCILLA, 1.05),
+        T(X, 860, "y no sabe", F(SERIF, 112), ARCILLA, 0.8),
+        T(X, 990, "en qué se le va.", F(SERIF, 112), ARCILLA, 1.05),
     ], head=False)
     rows = [("Alquiler", 540000, "row"), ("Súper", 330000, "row"), ("Servicios", 120000, "row"),
             ("Transporte", 90000, "row"), ("Salidas y eventos", 280000, "row"), ("Suscripciones", 45000, "row"),
-            ("Varios", 130000, "row"), ("Total gastos", 1535000, "total"), ("Le queda", 265000, "save")]
+            ("Varios", 130000, "row"), ("Total gastos", 1535000, "total"), ("Debería quedarle", 265000, "save")]
     b = Scene(7.0, PAPEL, [
         T(X, 345, "PASO 1", F(SANS_B, 28), ARCILLA, 0.05, track=4),
         T(X, 420, "Anotamos todo.", F(SERIF, 72), TINTA, 0.1),
@@ -392,14 +393,14 @@ def v5():
     ], head=False)
     f = Scene(5.0, TINTA, [
         T(X, 520, "¿Y el tuyo?", F(SERIF, 120), PAPEL, 0.05),
-        Cycler(X, 700, ["Tu primer auto", "Esas vacaciones", "Mudarte", "Tu hipotecario", "Lo que quieras"], F(SERIF, 88), ARCILLA, 0.6, 0.62),
+        Cycler(X, 700, ["Tu primer auto", "Esas vacaciones", "Mudarte", "Tu hipotecario", "Lo que quieras"], F(SERIF, 88), PAPEL, 0.6, 0.62),
         T(X, 880, "Lo armamos con vos,", F(SANS, 50), PMUTED, 1.4),
         T(X, 950, "paso a paso.", F(SANS, 50), PMUTED, 1.55),
     ], head=False)
     g = Scene(4.2, PAPEL, [
         wordmark(W / 2, 600, 190, 0.05),
         Text(W / 2, 695, [("Tu plata, con calma.", F(SANS, 48), MUTED)], 0.3, anchor="m"),
-        Pill(W / 2, 860, [("Escribinos ", F(SANS, 48), PAPEL), ("CALMA", F(SANS_B, 48), (232, 168, 140)), (" por DM", F(SANS, 48), PAPEL)], 0.65),
+        Pill(W / 2, 860, [("Escribinos ", F(SANS, 48), PAPEL), ("CALMA", F(SANS_B, 48), ARCILLA_CL), (" por DM", F(SANS, 48), PAPEL)], 0.65),
         T(W / 2, 1005, "Camil y Lautaro", F(SANS, 40), MUTED, 1.0, anchor="m"),
         T(W / 2, 1180, "Caso ficticio con fines ilustrativos.", F(SANS, 28), MUTED, 1.0, anchor="m"),
     ], head=False, fade_out=False)
@@ -407,7 +408,7 @@ def v5():
 
 
 # ---------------- 6. Aguinaldo ----------------
-CLAY_L = (222, 170, 146)
+CLAY_L = ARCILLA_CL
 
 def v6():
     a = Scene(3.8, PAPEL, [
@@ -434,7 +435,7 @@ def v6():
         T(X, 360, "UNA FORMA SIMPLE", F(SANS_B, 28), ARCILLA, 0.05, track=4),
         T(X, 470, "Dividilo en tres.", F(SERIF, 88), TINTA, 0.1),
         Bar(X, 540, bw, 120, segs, 0.4),
-        seglab(0, "1/3", TINTA, 1.2), seglab(1, "1/3", ARCILLA, 1.8), seglab(2, "1/3", (196, 132, 104), 2.4),
+        seglab(0, "1/3", TINTA, 1.2), seglab(1, "1/3", ARCILLA, 1.8), seglab(2, "1/3", ARCILLA, 2.4),
         *row(850, TINTA, "Cancelá deudas o cuotas", 3.0),
         *row(960, ARCILLA, "Sumalo a tu objetivo", 3.8),
         *row(1070, CLAY_L, "Disfrutalo sin culpa", 4.6),
@@ -448,7 +449,7 @@ def v6():
         T(W / 2, 430, "¿Lo planificamos juntos?", F(SERIF, 72), TINTA, 0.05, anchor="m"),
         wordmark(W / 2, 640, 180, 0.35),
         Text(W / 2, 730, [("Tu plata, con calma.", F(SANS, 48), MUTED)], 0.55, anchor="m"),
-        Pill(W / 2, 890, [("Escribinos ", F(SANS, 48), PAPEL), ("CALMA", F(SANS_B, 48), (232, 168, 140)), (" por DM", F(SANS, 48), PAPEL)], 0.9),
+        Pill(W / 2, 890, [("Escribinos ", F(SANS, 48), PAPEL), ("CALMA", F(SANS_B, 48), ARCILLA_CL), (" por DM", F(SANS, 48), PAPEL)], 0.9),
         T(W / 2, 1035, "Camil y Lautaro", F(SANS, 40), MUTED, 1.25, anchor="m"),
     ], head=False, fade_out=False)
     return [a, b, c, d, e]
@@ -486,7 +487,7 @@ def v7():
         T(X, 990, "¿No llegás? Empezá con 5%.", F(SANS, 46), PMUTED, 1.7),
     ], head=False)
     r3 = Scene(4.8, PAPEL, [
-        eb("REGLA 3 · FONDO DE EMERGENCIA"),
+        eb("REGLA 3 · FONDO DE TRANQUILIDAD"),
         T(X, 520, "3 a 6 meses", F(SERIF_B, 130), TINTA, 0.15),
         T(X, 610, "de gastos, guardados aparte.", F(SERIF, 64), TINTA, 0.4),
         Months(690, 140, 0.9, step=0.22),
@@ -514,7 +515,7 @@ def v7():
         T(W / 2, 430, "¿Cuántas cumplís?", F(SERIF, 76), TINTA, 0.05, anchor="m"),
         wordmark(W / 2, 640, 180, 0.35),
         Text(W / 2, 730, [("Tu plata, con calma.", F(SANS, 48), MUTED)], 0.55, anchor="m"),
-        Pill(W / 2, 890, [("Escribinos ", F(SANS, 48), PAPEL), ("CALMA", F(SANS_B, 48), (232, 168, 140)), (" por DM", F(SANS, 48), PAPEL)], 0.9),
+        Pill(W / 2, 890, [("Escribinos ", F(SANS, 48), PAPEL), ("CALMA", F(SANS_B, 48), ARCILLA_CL), (" por DM", F(SANS, 48), PAPEL)], 0.9),
         T(W / 2, 1035, "Camil y Lautaro", F(SANS, 40), MUTED, 1.25, anchor="m"),
     ], head=False, fade_out=False)
     return [a, r1, r2, r3, r4, r5, e]
@@ -571,7 +572,7 @@ def v8():
         bg = TINTA if dark else PAPEL
         fg = PAPEL if dark else TINTA
         mu = PMUTED if dark else MUTED
-        card = TINTA2 if dark else (251, 248, 242)
+        card = TINTA2 if dark else HUESO
         scenes.append(Scene(5.4, bg, [
             T(X, 345, f"LIBRO {i + 1}/5", F(SANS_B, 28), ARCILLA, 0.05, track=4),
             BookCard(380, title, author, 0.15, card, fg, mu),
@@ -584,7 +585,7 @@ def v8():
         T(W / 2, 430, "¿Cuál ya leíste?", F(SERIF, 76), TINTA, 0.05, anchor="m"),
         wordmark(W / 2, 640, 180, 0.35),
         Text(W / 2, 730, [("Tu plata, con calma.", F(SANS, 48), MUTED)], 0.55, anchor="m"),
-        Pill(W / 2, 890, [("Escribinos ", F(SANS, 48), PAPEL), ("CALMA", F(SANS_B, 48), (232, 168, 140)), (" por DM", F(SANS, 48), PAPEL)], 0.9),
+        Pill(W / 2, 890, [("Escribinos ", F(SANS, 48), PAPEL), ("CALMA", F(SANS_B, 48), ARCILLA_CL), (" por DM", F(SANS, 48), PAPEL)], 0.9),
         T(W / 2, 1035, "Camil y Lautaro", F(SANS, 40), MUTED, 1.25, anchor="m"),
     ], head=False, fade_out=False))
     return scenes
@@ -639,13 +640,126 @@ def v9():
         Text(W / 2, 430, [("La primera charla es ", F(SERIF, 70), TINTA), ("gratis", F(SERIF, 70), ARCILLA), (".", F(SERIF, 70), TINTA)], 0.05, anchor="m"),
         wordmark(W / 2, 640, 180, 0.35),
         Text(W / 2, 730, [("Tu plata, con calma.", F(SANS, 48), MUTED)], 0.55, anchor="m"),
-        Pill(W / 2, 890, [("Escribinos ", F(SANS, 48), PAPEL), ("CALMA", F(SANS_B, 48), (232, 168, 140)), (" por DM", F(SANS, 48), PAPEL)], 0.9),
+        Pill(W / 2, 890, [("Escribinos ", F(SANS, 48), PAPEL), ("CALMA", F(SANS_B, 48), ARCILLA_CL), (" por DM", F(SANS, 48), PAPEL)], 0.9),
         T(W / 2, 1035, "Sin compromiso. Cancelás cuando quieras.", F(SANS, 38), MUTED, 1.3, anchor="m"),
     ], head=False, fade_out=False)
     return [a, b, c, d, e, f]
 
 
-VIDEOS = {"1": (v1, "cala_01_gastos_hormiga"), "2": (v2, "cala_02_pagate_primero"), "3": (v3, "cala_03_anuncio"), "4": (v4, "cala_04_anuncio_fondo_emergencia"), "5": (v5, "cala_05_caso_sofi"), "6": (v6, "cala_06_aguinaldo"), "7": (v7, "cala_07_cinco_reglas"), "8": (v8, "cala_08_libros"), "9": (v9, "cala_09_planes")}
+def cierre(pregunta, sub="Camil y Lautaro", dur=3.6):
+    return Scene(dur, PAPEL, [
+        T(W / 2, 430, pregunta, F(SERIF, 72), TINTA, 0.05, anchor="m"),
+        wordmark(W / 2, 640, 180, 0.2),
+        Text(W / 2, 730, [("Tu plata, con calma.", F(SANS, 48), MUTED)], 0.35, anchor="m"),
+        Pill(W / 2, 890, [("Escribinos ", F(SANS, 48), PAPEL), ("CALMA", F(SANS_B, 48), ARCILLA_CL), (" por DM", F(SANS, 48), PAPEL)], 0.55),
+        T(W / 2, 1035, sub, F(SANS, 38), MUTED, 0.8, anchor="m"),
+    ], head=False, fade_out=False)
+
+
+# ---------------- 10. Devolucion del 30% (enero 2027) ----------------
+def v10():
+    a = Scene(3.2, TINTA, [
+        T(X, 470, "¿Pagaste algo", F(SERIF, 116), PAPEL, -0.6),
+        T(X, 600, "en dólares con", F(SERIF, 116), PAPEL, -0.6),
+        T(X, 730, "la tarjeta?", F(SERIF, 116), PAPEL, -0.6),
+        T(X, 930, "Puede haber plata tuya", F(SANS_B, 54), PAPEL, 0.7),
+        T(X, 1005, "para recuperar.", F(SANS_B, 54), PAPEL, 0.8),
+    ], head=False)
+    b = Scene(4.4, PAPEL, [
+        T(X, 370, "EL RECARGO", F(SANS_B, 28), ARCILLA, 0.0, track=4),
+        Counter(X, 610, 30, 0.1, 0.8, F(SERIF_B, 250), ARCILLA, suffix="%"),
+        T(X, 750, "Te lo cobran de más en", F(SERIF, 76), TINTA, 0.5),
+        T(X, 840, "cada consumo del exterior.", F(SERIF, 76), TINTA, 0.6),
+        T(X, 1000, "Si lo pagaste en pesos, es un", F(SANS, 46), MUTED, 1.6),
+        T(X, 1064, "adelanto de impuestos: se puede pedir.", F(SANS, 46), MUTED, 1.7),
+    ], head=False)
+    rows = [("Suscripciones", "US$ 50 / mes", "row"), ("Recargo del 30%", "US$ 15 / mes", "row"), ("En todo 2026", "US$ 180", "total")]
+    c = Scene(4.4, PAPEL, [
+        T(X, 370, "UN EJEMPLO", F(SANS_B, 28), ARCILLA, 0.0, track=4),
+        T(X, 490, "Chiquito, pero suma.", F(SERIF, 88), TINTA, 0.05),
+        Sheet(580, rows, 0.2, step=0.65, rh=110, heads=("CONCEPTO", "EQUIVALE A")),
+        T(X, 1110, "La devolución es en pesos.", F(SANS, 42), MUTED, 2.6),
+    ], head=False)
+    d = Scene(5.6, TINTA, [
+        T(X, 370, "SI NO PAGÁS GANANCIAS", F(SANS_B, 28), ARCILLA, 0.0, track=4),
+        T(X, 500, "Desde el 1° de enero", F(SERIF, 88), PAPEL, 0.05),
+        T(X, 600, "lo pedís en ARCA.", F(SERIF, 88), PAPEL, 0.15),
+        *item(770, "Entrá con tu clave fiscal", 0.9, F(SANS, 46), "check", PAPEL),
+        *item(880, "“Devolución de percepciones”", 1.6, F(SANS, 46), "check", PAPEL),
+        *item(990, "Un pedido por cada mes", 2.3, F(SANS, 46), "check", PAPEL),
+        T(X, 1130, "¿Te retienen Ganancias? Va por", F(SANS, 38), PMUTED, 3.1),
+        T(X, 1184, "SiRADIG, hasta el 31 de marzo.", F(SANS, 38), PMUTED, 3.2),
+    ], head=False)
+    e = Scene(3.4, PAPEL, [
+        T(X, 640, "Mandáselo a alguien", F(SERIF, 100), TINTA, 0.0),
+        T(X, 755, "que viajó este año.", F(SERIF, 100), TINTA, 0.1),
+        T(X, 920, "Y guardalo para enero.", F(SANS, 50), MUTED, 0.8),
+    ], head=False)
+    return [a, b, c, d, e, cierre("¿Ordenamos tu plata?", "Información general. Consultá tu caso.")]
+
+
+# ---------------- 11. Cuantas horas cuesta ----------------
+def v11():
+    a = Scene(3.4, PAPEL, [
+        T(X, 470, "Estas zapatillas", F(SERIF, 112), TINTA, -0.6),
+        T(X, 600, "no cuestan", F(SERIF, 112), TINTA, -0.6),
+        T(X, 790, "$180.000", F(SERIF_B, 170), TINTA, -0.6),
+        Strike(X - 6, X + int(F(SERIF_B, 170).getlength("$180.000")) + 8, 735, 0.9),
+    ], head=False)
+    b = Scene(3.2, TINTA, [
+        T(X, 560, "Cuestan", F(SERIF, 112), PAPEL, 0.0),
+        T(X, 790, "3 días", F(SERIF_B, 230), PAPEL, 0.25),
+        T(X, 930, "de tu trabajo.", F(SERIF, 112), PAPEL, 0.5),
+    ], head=False)
+    c = Scene(5.2, PAPEL, [
+        T(X, 370, "LA CUENTA", F(SANS_B, 28), ARCILLA, 0.0, track=4),
+        T(X, 490, "¿Cuánto vale tu hora?", F(SERIF, 88), TINTA, 0.05),
+        Sheet(580, [("Sueldo del mes", "$1.200.000", "row"), ("Horas trabajadas", "160", "row"), ("Tu hora vale", "$7.500", "total")], 0.2, step=0.75, rh=110, heads=("EJEMPLO", "")),
+        T(X, 1110, "Sueldo dividido horas. Hacé la tuya.", F(SANS, 42), MUTED, 3.0),
+    ], head=False)
+    d = Scene(5.4, PAPEL, [
+        T(X, 370, "AHORA MIRÁ LOS PRECIOS ASÍ", F(SANS_B, 28), ARCILLA, 0.0, track=4),
+        Sheet(430, [("Zapatillas, $180.000", "24 horas", "row"), ("Delivery, $30.000", "4 horas", "row"), ("Entrada, $90.000", "12 horas", "row"), ("Café, $6.000", "48 minutos", "row")], 0.1, step=0.6, rh=125, heads=("PRECIO DE EJEMPLO", "TU TIEMPO")),
+    ], head=False)
+    e = Scene(4.0, TINTA, [
+        T(X, 600, "No es para dejar", F(SERIF, 108), PAPEL, 0.0),
+        T(X, 725, "de comprar.", F(SERIF, 108), PAPEL, 0.1),
+        T(X, 900, "Es para elegir", F(SERIF, 108), PAPEL, 1.0),
+        T(X, 1025, "en qué vale la pena.", F(SERIF, 98), PAPEL, 1.1),
+    ], head=False)
+    return [a, b, c, d, e, cierre("¿Cuánto vale tu hora?")]
+
+
+# ---------------- 12. Tres preguntas en pareja ----------------
+def v12():
+    def q(n, bg, l, sub, dur=4.6):
+        fg, mu = (PAPEL, PMUTED) if bg == TINTA else (TINTA, MUTED)
+        els = [T(X, 520, n, F(SERIF, 170), ARCILLA, 0.0)]
+        els += [T(X, 690 + i * 112, s, F(SERIF, 96), fg, 0.15 + i * .12) for i, s in enumerate(l)]
+        y = 690 + len(l) * 112 + 40
+        els += [T(X, y + i * 64, s, F(SANS, 46), mu, 1.6 + i * .1) for i, s in enumerate(sub)]
+        return Scene(dur, bg, els, head=False)
+    a = Scene(3.4, PAPEL, [
+        T(X, 520, "3 preguntas de plata", F(SERIF, 98), TINTA, -0.6),
+        T(X, 640, "para hacerle", F(SERIF, 98), TINTA, -0.6),
+        T(X, 760, "a tu pareja.", F(SERIF, 98), TINTA, -0.6),
+        T(X, 930, "La segunda es la que", F(SANS_B, 52), TINTA, 0.8),
+        T(X, 1000, "casi nadie hace.", F(SANS_B, 52), TINTA, 0.9),
+    ], head=False)
+    return [a,
+        q("01", TINTA, ["¿Cuánto entra y", "cuánto sale en casa?"], ["Los dos tienen que saber el número.", "No solo el que paga las cuentas."]),
+        q("02", PAPEL, ["¿Hay alguna deuda", "que yo no sepa?"], ["Sin reproches. Lo que se sabe,", "se puede ordenar."]),
+        q("03", TINTA, ["¿Para qué estamos", "ahorrando?"], ["Si cada uno piensa en algo distinto,", "nunca alcanza."]),
+        Scene(3.6, PAPEL, [
+            T(X, 640, "Mandáselo.", F(SERIF, 150), TINTA, 0.0),
+            T(X, 800, "Y háblenlo con un mate,", F(SANS, 52), MUTED, 0.7),
+            T(X, 872, "no el día que llega la tarjeta.", F(SANS, 52), MUTED, 0.8),
+        ], head=False),
+        cierre("¿Lo ordenamos juntos?")]
+
+
+VIDEOS = {"1": (v1, "cala_01_gastos_hormiga"), "2": (v2, "cala_02_pagate_primero"), "3": (v3, "cala_03_anuncio"), "4": (v4, "cala_04_anuncio_fondo_emergencia"), "5": (v5, "cala_05_caso_sofi"), "6": (v6, "cala_06_aguinaldo"), "7": (v7, "cala_07_cinco_reglas"), "8": (v8, "cala_08_libros"), "9": (v9, "cala_09_planes"),
+          "10": (v10, "cala_10_devolucion_30"), "11": (v11, "cala_11_tu_hora"), "12": (v12, "cala_12_pareja")}
 
 if __name__ == "__main__":
     import os

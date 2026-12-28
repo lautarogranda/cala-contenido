@@ -21,6 +21,12 @@ python3 videos.py 7 render              # video final en out/
 
 Después copiar el archivo de `out/` a `videos/`.
 
+## Carruseles y música
+
+- `generador/carruseles.py`: carruseles 1080×1080 (se exportan a 2160 en `placas/`). Avisa con `DESBORDA` si un texto no entra. Requiere Playwright.
+- `generador/music.py`: música de fondo original, generada por código. Se agrega sola al renderizar.
+- Colores: los del design system de Cala (tokens). La arcilla va solo en eyebrows, cifras y el punto, nunca en palabras de un título.
+
 ## Reglas de estilo
 
 - Marca: wordmark "cala." (Fraunces, punto en arcilla), colores Tinta / Arcilla / Papel, texto en Plus Jakarta Sans.
