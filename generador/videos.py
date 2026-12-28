@@ -22,10 +22,10 @@ def item(y, text, t0, font=None, kind="dot", color=TINTA):
 # ---------------- 1. Gastos hormiga ----------------
 def v1():
     S1 = F(SERIF, 124)
-    a = Scene(4.0, PAPEL,
-              words(X, 820, [("¿A", TINTA), ("dónde", TINTA)], S1, 0.15)
-              + words(X, 965, [("se", TINTA), ("va", TINTA), ("tu", TINTA)], S1, 0.6)
-              + words(X, 1110, [("sueldo?", ARCILLA)], S1, 1.25), EB)
+    a = Scene(3.2, PAPEL,
+              words(X, 820, [("¿A", TINTA), ("dónde", TINTA)], S1, -1.2)
+              + words(X, 965, [("se", TINTA), ("va", TINTA), ("tu", TINTA)], S1, -1.2)
+              + words(X, 1110, [("sueldo?", ARCILLA)], S1, -1.2), EB)
     S2 = F(SERIF, 96)
     b = Scene(7.0, PAPEL, [
         T(X, 560, "No suele irse", S2, TINTA, 0.1),
@@ -758,8 +758,64 @@ def v12():
         cierre("¿Lo ordenamos juntos?")]
 
 
+# ---------------- 13. Tres señales ----------------
+def v13():
+    def s(n, bg, l, sub):
+        fg, mu = (PAPEL, PMUTED) if bg == TINTA else (TINTA, MUTED)
+        els = [T(X, 500, n, F(SERIF, 170), ARCILLA, 0.0)]
+        els += [T(X, 670 + i * 108, t, F(SERIF, 92), fg, 0.15 + i * .12) for i, t in enumerate(l)]
+        y = 670 + len(l) * 108 + 40
+        els += [T(X, y + i * 64, t, F(SANS, 46), mu, 1.4 + i * .1) for i, t in enumerate(sub)]
+        return Scene(4.2, bg, els, head=False)
+    a = Scene(3.0, PAPEL, [
+        T(X, 560, "3 señales de que", F(SERIF, 108), TINTA, -0.6),
+        T(X, 685, "tu plata se escapa.", F(SERIF, 100), TINTA, -0.6),
+        T(X, 850, "¿Cuántas te pasan?", F(SANS_B, 54), TINTA, 0.7),
+    ], head=False)
+    return [a,
+        s("01", TINTA, ["Llegás al 20 y no", "sabés en qué se fue."], ["No es que gastes mal.", "Es que nadie lo está anotando."]),
+        s("02", PAPEL, ["Pagás el mínimo", "“solo por este mes”."], ["Y el mes que viene, la deuda", "arranca más grande."]),
+        s("03", TINTA, ["Un imprevisto va", "directo a la tarjeta."], ["Falta un colchón. Se arma", "de a poco, empezando por un mes."]),
+        Scene(4.2, PAPEL, [
+            T(X, 520, "¿Te pasan dos?", F(SERIF, 116), TINTA, 0.0),
+            T(X, 690, "Anotá todo lo que gastás", F(SANS, 52), MUTED, 0.7),
+            T(X, 762, "durante 7 días. Nada más.", F(SANS, 52), MUTED, 0.8),
+            T(X, 930, "Con eso ya ves por dónde", F(SANS_B, 52), TINTA, 1.6),
+            T(X, 1002, "empezar.", F(SANS_B, 52), TINTA, 1.7),
+        ], head=False),
+        cierre("¿Lo vemos juntos?")]
+
+
+# ---------------- 14. "Es poquito" por año ----------------
+def v14():
+    a = Scene(3.0, PAPEL, [
+        T(X, 560, "“Es poquito,", F(SERIF, 136), TINTA, -0.6),
+        T(X, 710, "ya fue.”", F(SERIF, 136), TINTA, -0.6),
+        T(X, 880, "¿Y cuánto es en un año?", F(SANS_B, 54), TINTA, 0.8),
+    ], head=False)
+    b = Scene(6.6, PAPEL, [
+        T(X, 370, "POR VEZ Y POR AÑO", F(SANS_B, 28), ARCILLA, 0.0, track=4),
+        Sheet(430, [("Una suscripción, $9.000", "$108.000", "row"), ("2 cafés por semana, $6.000", "$624.000", "row"), ("Salida semanal, $30.000", "$1.560.000", "row"), ("Todo junto", "$2.292.000", "total")], 0.1, step=0.95, rh=128, heads=("EJEMPLO", "EN UN AÑO")),
+        T(X, 1130, "Montos de ejemplo.", F(SANS, 38), MUTED, 4.4),
+    ], head=False)
+    c = Scene(4.4, TINTA, [
+        T(X, 560, "No es para", F(SERIF, 120), PAPEL, 0.0),
+        T(X, 695, "sacarlo.", F(SERIF, 120), PAPEL, 0.1),
+        T(X, 880, "Es para saberlo.", F(SERIF, 112), PAPEL, 1.0),
+    ], head=False)
+    d = Scene(5.0, PAPEL, [
+        T(X, 400, "Elegí uno y preguntate:", F(SERIF, 80), TINTA, 0.0),
+        *item(600, "¿Lo disfruto?", 0.6),
+        *item(730, "¿Lo elegiría de nuevo?", 1.2),
+        *item(860, "¿O es costumbre?", 1.8),
+        T(X, 1040, "Si es costumbre, probá un mes sin.", F(SANS_B, 46), TINTA, 2.7),
+    ], head=False)
+    return [a, b, c, d, cierre("¿Hacemos la cuenta?")]
+
+
 VIDEOS = {"1": (v1, "cala_01_gastos_hormiga"), "2": (v2, "cala_02_pagate_primero"), "3": (v3, "cala_03_anuncio"), "4": (v4, "cala_04_anuncio_fondo_emergencia"), "5": (v5, "cala_05_caso_sofi"), "6": (v6, "cala_06_aguinaldo"), "7": (v7, "cala_07_cinco_reglas"), "8": (v8, "cala_08_libros"), "9": (v9, "cala_09_planes"),
-          "10": (v10, "cala_10_devolucion_30"), "11": (v11, "cala_11_tu_hora"), "12": (v12, "cala_12_pareja")}
+          "10": (v10, "cala_10_devolucion_30"), "11": (v11, "cala_11_tu_hora"), "12": (v12, "cala_12_pareja"),
+          "13": (v13, "cala_13_tres_senales"), "14": (v14, "cala_14_es_poquito")}
 
 if __name__ == "__main__":
     import os

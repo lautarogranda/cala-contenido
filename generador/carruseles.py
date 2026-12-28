@@ -50,10 +50,33 @@ C = {
  ("", "<h2>Cómo se calcula</h2>" + tab(("Alquiler, comida, servicios, transporte y salud", "$900.000"), ("Meses que elegís", "× 3"), ("Tu fondo", "$2.700.000", 1)) + "<small>Montos de ejemplo. Los gustos no entran en esta cuenta.</small>"),
  ("", "<h2>¿Parece mucho? Empezá por un mes.</h2><p>El primer mes es el que más cambia cómo dormís. En somoscala.lat tenés una calculadora gratis para saber en cuánto tiempo llegás.</p>"),
  fin("¿Para cuántos meses te alcanza hoy?", "Si no lo sabés, empecemos por ahí.")],
+"c05_resumen_tarjeta": [
+ ("d", "<h1>5 cosas para mirar en el resumen de la tarjeta.</h1><p>Lleva cinco minutos y casi nadie lo hace.</p>"),
+ ("", q("01", "El total, no el mínimo.", "El mínimo parece un alivio, pero lo que queda se financia y crece.")),
+ ("", q("02", "Los cargos que no reconocés.", "Si algo no te suena, preguntá en el banco cuanto antes: los reclamos tienen plazo.")),
+ ("", q("03", "Las suscripciones.", "Las que usás, las que olvidaste y la prueba gratis que ya no es gratis.")),
+ ("", q("04", "Las cuotas que faltan.", "Sumalas. Esa plata de los próximos meses ya está gastada.")),
+ ("", q("05", "La fecha de cierre.", "Lo que comprás después del cierre entra en el resumen siguiente. Sirve para organizarte.")),
+ fin("Guardalo para el próximo resumen.", "¿Querés que lo miremos juntos?")],
+"c06_vacaciones": [
+ ("d", "<h1>Vacaciones que no se pagan hasta junio.</h1><p>Cuatro pasos antes de armar el bolso.</p>"),
+ ("", q("01", "Poné un total antes de elegir destino.", "Primero cuánto, después dónde. Al revés, siempre se estira.")),
+ ("", q("02", "Separá lo fijo.", "Pasajes o nafta, alojamiento y peajes. Eso ya lo sabés antes de salir.")),
+ ("", "<div class=n style=font-size:84px>03</div><h2 style=font-size:56px>Lo que queda, dividilo por día.</h2>" + tab(("Total", "$1.500.000"), ("Pasajes y alojamiento", "$800.000"), ("Queda para 7 días", "$700.000"), ("Por día", "$100.000", 1)) + "<small>Montos de ejemplo. Poné los tuyos.</small>"),
+ ("", q("04", "Si un día gastás menos, pasa al siguiente.", "Ese margen es el que paga la cena linda, sin culpa.")),
+ fin("Mandáselo a quien viaja con vos.", "¿Armamos el presupuesto del viaje?")],
+"c07_presupuesto_15": [
+ ("d", "<h1>Tu presupuesto en 15 minutos.</h1><p>Sin planillas raras. Con papel alcanza.</p>"),
+ ("", q("01", "Anotá lo que entra.", "Lo que cobrás en mano. Si varía, usá el mes más bajo de los últimos tres.")),
+ ("", q("02", "Restá lo que no se negocia.", "Alquiler o expensas, comida, servicios, transporte, salud y cuotas.")),
+ ("", q("03", "Separá tu ahorro.", "Aunque sea un 5%. Va acá, antes de los gustos, no al final.")),
+ ("", q("04", "Lo que queda es para vivir.", "Dividilo por cuatro y tenés tu número de la semana.")),
+ ("", "<h2>Un ejemplo</h2>" + tab(("Entra", "$1.500.000"), ("Lo que no se negocia", "$1.025.000"), ("Ahorro, 5%", "$75.000"), ("Queda", "$400.000", 1), ("Por semana", "$100.000")) + "<small>Montos de ejemplo.</small>"),
+ fin("Hacelo hoy, que recién arranca el mes.", "¿No te cierran los números? Los vemos juntos.")],
 }
 def html(i, n, cls, body):
     nav = "Deslizá" if i == 0 else f"{i + 1} de {n}"
-    return f"<style>{CSS}</style><div class='p {cls}'><div class=top><span class=wm>cala<i>.</i></span><span class=eb>APRENDÉ CON CALA</span></div><div class=m>{body}</div><div class=bot><span>somoscala.lat</span><span>{nav}</span></div></div>"
+    return f"<!DOCTYPE html><meta charset=utf-8><style>{CSS}</style><div class='p {cls}'><div class=top><span class=wm>cala<i>.</i></span><span class=eb>APRENDÉ CON CALA</span></div><div class=m>{body}</div><div class=bot><span>somoscala.lat</span><span>{nav}</span></div></div>"
 if __name__ == "__main__":
     out = D.parent / "placas"; out.mkdir(exist_ok=True)
     with sync_playwright() as p:
