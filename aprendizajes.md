@@ -61,7 +61,7 @@ Texto que abre con un dolor contra texto que abre con el tema. Se decide por com
 
 ### Para la tarea de los lunes y para Lautaro
 - Hay 8 borradores del lote 2 sin programar (31/12 al 6/1). Buffer permite 10 publicaciones programadas a la vez y hoy hay 10: se libera un lugar con cada una que sale. En `lotes/` figuran "para aprobar", así que falta el sí de Lautaro para programarlos. Hasta que se programen, desde el 31/12 sale 1 pieza por día, no 2, y eso sesga la prueba 3.
-- Borrador del 6/1 (`6b32ef4a7cf40506c85c4b5a`): dice "Muchas veces no es falta de plata, es falta de método". Va contra las reglas. Propuesta: "A veces no alcanza. Y a veces alcanza, pero no sabés en qué se fue. Mirarlo con alguien ayuda en los dos casos." Revisar si el video dice lo mismo.
+- Borrador del 6/1 (`6b32ef4a7cf40506c85c4b5a`): dice "Muchas veces no es falta de plata, es falta de método". Va contra las reglas. Propuesta: "A veces no alcanza. Y a veces alcanza, pero no sabés en qué se fue. Mirarlo con alguien ayuda en los dos casos." El video (`cala_03_anuncio.mp4`) lo dice todavía más tajante, en pantalla: "No es falta de plata. Es falta de método." Cambiar el texto no alcanza: no programar hasta rehacer esa escena, con el sí de Lautaro.
 - Borrador del 1/1 19:30 y carrusel del 5/1 19:30 abren casi igual ("Si mañana dejás de cobrar..."). Conviene cambiar uno.
 - Borrador del 5/1 12:30: "Casi nunca se va en lo grande" es una afirmación sin fuente. Revisar.
 - Dolor 2 (me endeudo para vivir) sigue sin pieza y es de los más nombrados en las encuestas: candidato para el próximo lote.
