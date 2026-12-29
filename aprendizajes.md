@@ -75,3 +75,4 @@ Texto que abre con un dolor contra texto que abre con el tema. Se decide por com
 - Sin la firma "Camil y Lautaro" en cierres de video ni en textos. Se mantiene "Somos Camil y Lautaro, economistas" en la presentación, porque ahí es el contenido. Esto reemplaza la regla "Firmamos como personas" de `voz-y-tono.md`.
 - Aprobó el video nuevo de presentación (6/1 19:30).
 - Se rehicieron las placas c02 a c07 y los videos 04, 05, 11, 12, 13 y 14. Solo cambió eso. Las dos piezas ya publicadas (28/12 y 29/12) quedan como estaban.
+- Textos corregidos el 29/12 a la noche: el del 1/1 19:30 pasó de "Si mañana dejás de cobrar, ¿cuántos meses aguantás?" a "¿Te despertás de noche pensando en las cuentas?" (dolor 7; el carrusel del 5/1 abría casi igual). En el del 5/1 12:30, "Casi nunca se va en lo grande" pasó a "Una parte se va en gastos hormiga", porque no había fuente.
