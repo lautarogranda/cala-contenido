@@ -75,7 +75,7 @@ C = {
  fin("Hacelo hoy, que recién arranca el mes.", "¿No te cierran los números? Los vemos juntos.")],
 }
 def html(i, n, cls, body):
-    nav = "Deslizá" if i == 0 else f"{i + 1} de {n}"
+    nav = "Deslizá" if i == 0 else ""
     return f"<!DOCTYPE html><meta charset=utf-8><style>{CSS}</style><div class='p {cls}'><div class=top><span class=wm>cala<i>.</i></span><span class=eb>APRENDÉ CON CALA</span></div><div class=m>{body}</div><div class=bot><span>somoscala.lat</span><span>{nav}</span></div></div>"
 if __name__ == "__main__":
     out = D.parent / "placas"; out.mkdir(exist_ok=True)

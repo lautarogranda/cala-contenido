@@ -69,3 +69,9 @@ Texto que abre con un dolor contra texto que abre con el tema. Se decide por com
 ### 29/12, 10:20 · Respuesta de Lautaro
 - Aprobó programar 7 borradores: 31/12 11:00, 1/1 19:30, 2/1 12:30, 3/1 12:30, 4/1 12:30, 5/1 12:30 y 6/1 12:30. Entran por orden de fecha a medida que Buffer libera lugar (tope de 10). Antes de programar uno, revisar que siga en borrador y que no haya pasado su hora.
 - Aprobó rehacer la escena del video de presentación (6/1 19:30). Ahora dice: "A veces no alcanza. A veces falta orden. En los dos casos, lo miramos sin culpa." Queda en borrador hasta que Lautaro vea el resultado.
+
+### 29/12, 20:00 · Pedidos de Lautaro (valen para todo lo nuevo)
+- Placas sin número de página ("2 de 7"). La tapa conserva "Deslizá".
+- Sin la firma "Camil y Lautaro" en cierres de video ni en textos. Se mantiene "Somos Camil y Lautaro, economistas" en la presentación, porque ahí es el contenido. Esto reemplaza la regla "Firmamos como personas" de `voz-y-tono.md`.
+- Aprobó el video nuevo de presentación (6/1 19:30).
+- Se rehicieron las placas c02 a c07 y los videos 04, 05, 11, 12, 13 y 14. Solo cambió eso. Las dos piezas ya publicadas (28/12 y 29/12) quedan como estaban.

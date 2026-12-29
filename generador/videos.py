@@ -208,7 +208,6 @@ def v4():
         wordmark(W / 2, 590, 200, 0.05),
         Text(W / 2, 685, [("Tu plata, con calma.", F(SANS, 50), MUTED)], 0.35, anchor="m"),
         Pill(W / 2, 850, [("Escribinos ", F(SANS, 48), PAPEL), ("CALMA", F(SANS_B, 48), ARCILLA_CL), (" por DM", F(SANS, 48), PAPEL)], 0.75),
-        T(W / 2, 1000, "Camil y Lautaro", F(SANS, 40), MUTED, 1.25, anchor="m"),
     ], head=False, fade_out=False)
     return [a, b, c, d, e]
 
@@ -402,7 +401,6 @@ def v5():
         wordmark(W / 2, 600, 190, 0.05),
         Text(W / 2, 695, [("Tu plata, con calma.", F(SANS, 48), MUTED)], 0.3, anchor="m"),
         Pill(W / 2, 860, [("Escribinos ", F(SANS, 48), PAPEL), ("CALMA", F(SANS_B, 48), ARCILLA_CL), (" por DM", F(SANS, 48), PAPEL)], 0.65),
-        T(W / 2, 1005, "Camil y Lautaro", F(SANS, 40), MUTED, 1.0, anchor="m"),
         T(W / 2, 1180, "Caso ficticio con fines ilustrativos.", F(SANS, 28), MUTED, 1.0, anchor="m"),
     ], head=False, fade_out=False)
     return [a, b, c, d, e, f, g]
@@ -451,7 +449,6 @@ def v6():
         wordmark(W / 2, 640, 180, 0.35),
         Text(W / 2, 730, [("Tu plata, con calma.", F(SANS, 48), MUTED)], 0.55, anchor="m"),
         Pill(W / 2, 890, [("Escribinos ", F(SANS, 48), PAPEL), ("CALMA", F(SANS_B, 48), ARCILLA_CL), (" por DM", F(SANS, 48), PAPEL)], 0.9),
-        T(W / 2, 1035, "Camil y Lautaro", F(SANS, 40), MUTED, 1.25, anchor="m"),
     ], head=False, fade_out=False)
     return [a, b, c, d, e]
 
@@ -517,7 +514,6 @@ def v7():
         wordmark(W / 2, 640, 180, 0.35),
         Text(W / 2, 730, [("Tu plata, con calma.", F(SANS, 48), MUTED)], 0.55, anchor="m"),
         Pill(W / 2, 890, [("Escribinos ", F(SANS, 48), PAPEL), ("CALMA", F(SANS_B, 48), ARCILLA_CL), (" por DM", F(SANS, 48), PAPEL)], 0.9),
-        T(W / 2, 1035, "Camil y Lautaro", F(SANS, 40), MUTED, 1.25, anchor="m"),
     ], head=False, fade_out=False)
     return [a, r1, r2, r3, r4, r5, e]
 
@@ -587,7 +583,6 @@ def v8():
         wordmark(W / 2, 640, 180, 0.35),
         Text(W / 2, 730, [("Tu plata, con calma.", F(SANS, 48), MUTED)], 0.55, anchor="m"),
         Pill(W / 2, 890, [("Escribinos ", F(SANS, 48), PAPEL), ("CALMA", F(SANS_B, 48), ARCILLA_CL), (" por DM", F(SANS, 48), PAPEL)], 0.9),
-        T(W / 2, 1035, "Camil y Lautaro", F(SANS, 40), MUTED, 1.25, anchor="m"),
     ], head=False, fade_out=False))
     return scenes
 
@@ -647,13 +642,13 @@ def v9():
     return [a, b, c, d, e, f]
 
 
-def cierre(pregunta, sub="Camil y Lautaro", dur=3.6):
+def cierre(pregunta, sub=None, dur=3.6):
     return Scene(dur, PAPEL, [
         T(W / 2, 430, pregunta, F(SERIF, 72), TINTA, 0.05, anchor="m"),
         wordmark(W / 2, 640, 180, 0.2),
         Text(W / 2, 730, [("Tu plata, con calma.", F(SANS, 48), MUTED)], 0.35, anchor="m"),
         Pill(W / 2, 890, [("Escribinos ", F(SANS, 48), PAPEL), ("CALMA", F(SANS_B, 48), ARCILLA_CL), (" por DM", F(SANS, 48), PAPEL)], 0.55),
-        T(W / 2, 1035, sub, F(SANS, 38), MUTED, 0.8, anchor="m"),
+        *([T(W / 2, 1035, sub, F(SANS, 38), MUTED, 0.8, anchor="m")] if sub else []),
     ], head=False, fade_out=False)
 
 
