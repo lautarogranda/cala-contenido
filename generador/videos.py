@@ -110,11 +110,12 @@ def v3():
         T(X, 960, "Y a fin de mes…", F(SANS, 54), MUTED, 1.45),
         T(X, 1095, "¿en qué se fue?", F(SERIF, 108), ARCILLA, 1.95),
     ], head=False)
-    b = Scene(3.9, TINTA, [
-        T(X, 560, "No es falta", S, PAPEL, 0.05),
-        T(X, 700, "de plata.", S, PAPEL, 0.2),
-        T(X, 900, "Es falta", S, PAPEL, 1.15),
-        Text(X, 1040, [("de ", S, PAPEL), ("método", S, ARCILLA), (".", S, PAPEL)], 1.3),
+    b = Scene(4.9, TINTA, [
+        T(X, 500, "A veces", S, PAPEL, 0.05),
+        T(X, 640, "no alcanza.", S, PAPEL, 0.2),
+        T(X, 830, "A veces", S, PAPEL, 1.15),
+        T(X, 970, "falta orden.", S, PAPEL, 1.3),
+        T(X, 1120, "En los dos casos, lo miramos sin culpa.", F(SANS, 48), PMUTED, 2.2),
     ], head=False)
     C = F(SANS, 50)
     c = Scene(5.2, PAPEL, [

@@ -65,3 +65,7 @@ Texto que abre con un dolor contra texto que abre con el tema. Se decide por com
 - Borrador del 1/1 19:30 y carrusel del 5/1 19:30 abren casi igual ("Si mañana dejás de cobrar..."). Conviene cambiar uno.
 - Borrador del 5/1 12:30: "Casi nunca se va en lo grande" es una afirmación sin fuente. Revisar.
 - Dolor 2 (me endeudo para vivir) sigue sin pieza y es de los más nombrados en las encuestas: candidato para el próximo lote.
+
+### 29/12, 10:20 · Respuesta de Lautaro
+- Aprobó programar 7 borradores: 31/12 11:00, 1/1 19:30, 2/1 12:30, 3/1 12:30, 4/1 12:30, 5/1 12:30 y 6/1 12:30. Entran por orden de fecha a medida que Buffer libera lugar (tope de 10). Antes de programar uno, revisar que siga en borrador y que no haya pasado su hora.
+- Aprobó rehacer la escena del video de presentación (6/1 19:30). Ahora dice: "A veces no alcanza. A veces falta orden. En los dos casos, lo miramos sin culpa." Queda en borrador hasta que Lautaro vea el resultado.
