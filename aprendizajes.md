@@ -27,4 +27,4 @@ Texto que abre con un dolor contra texto que abre con el tema. Se decide por com
 - Nuevo destino para conversión: `somoscala.lat/ig` (va a `/charla/`). La persona elige día y momento y se abre WhatsApp con el mensaje armado. Reemplaza a `/registro` como link recomendado de la biografía: ahí había que crear cuenta y completar un diagnóstico de unos 10 minutos antes de hablar.
 - Medición: los mensajes de WhatsApp que dicen "Los conocí por Instagram" vienen de ese link. No se ven desde Buffer: preguntarle a Lautaro cuántos hubo.
 - Sin confirmar: si la biografía ya tiene ese link. No escribir "link en la bio" en los textos hasta que Lautaro lo confirme.
-- Pendiente: agenda de turnos de Google de Lautaro para mostrar horarios libres reales.
+- Actualización: la agenda de turnos de Google ya está conectada; la persona reserva en los horarios libres de Lautaro (30 minutos, por Google Meet). Las reservas de la agenda no dicen de dónde vino la persona: contar los eventos "Introducción Somos Cala" de Google Calendar y preguntarle a Lautaro el origen.
