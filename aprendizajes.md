@@ -1,6 +1,6 @@
 # Aprendizajes de Instagram
 
-Lo escribe la tarea de análisis de los jueves. Leelo antes de producir un lote nuevo y aplicá las pruebas en curso.
+Lo escribe la tarea diaria de análisis. Leelo antes de producir un lote nuevo y aplicá las pruebas en curso.
 
 ## 28/12/2026 · Punto de partida
 
@@ -12,3 +12,12 @@ Lo escribe la tarea de análisis de los jueves. Leelo antes de producir un lote 
 1. Turno: mediodía (12:30) contra tarde (19:30). Se decide por alcance mediano con 5 piezas o más por turno.
 2. Formato: reel contra carrusel. Alcance para reels, guardados sobre alcance para carruseles.
 3. Frecuencia: 2 por día. Si el alcance mediano por pieza baja dos semanas seguidas, volver a 1.
+
+## 29/12/2026 · Primera mejora aplicada
+
+- Métricas del primer reel: todavía sin datos en Buffer.
+- Cambio: ocho textos ya programados ahora arrancan por un dolor concreto (ver `dolores.md`). Los videos y placas no cambiaron.
+- Textos vigentes: los de Buffer. Los de `lotes/` quedaron desactualizados en esas ocho piezas.
+
+### Prueba 4
+Texto que abre con un dolor contra texto que abre con el tema. Se decide por comentarios, envíos y guardados sobre alcance, con 5 piezas o más de cada tipo. Ojo: cambia el texto, no el video, así que no explica el alcance del primer segundo.
