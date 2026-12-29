@@ -21,3 +21,10 @@ Lo escribe la tarea diaria de análisis. Leelo antes de producir un lote nuevo y
 
 ### Prueba 4
 Texto que abre con un dolor contra texto que abre con el tema. Se decide por comentarios, envíos y guardados sobre alcance, con 5 piezas o más de cada tipo. Ojo: cambia el texto, no el video, así que no explica el alcance del primer segundo.
+
+## 29/12/2026 · Camino a la llamada
+
+- Nuevo destino para conversión: `somoscala.lat/ig` (va a `/charla/`). La persona elige día y momento y se abre WhatsApp con el mensaje armado. Reemplaza a `/registro` como link recomendado de la biografía: ahí había que crear cuenta y completar un diagnóstico de unos 10 minutos antes de hablar.
+- Medición: los mensajes de WhatsApp que dicen "Los conocí por Instagram" vienen de ese link. No se ven desde Buffer: preguntarle a Lautaro cuántos hubo.
+- Sin confirmar: si la biografía ya tiene ese link. No escribir "link en la bio" en los textos hasta que Lautaro lo confirme.
+- Pendiente: agenda de turnos de Google de Lautaro para mostrar horarios libres reales.
