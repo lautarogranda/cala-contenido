@@ -28,3 +28,40 @@ Texto que abre con un dolor contra texto que abre con el tema. Se decide por com
 - Medición: los mensajes de WhatsApp que dicen "Los conocí por Instagram" vienen de ese link. No se ven desde Buffer: preguntarle a Lautaro cuántos hubo.
 - Sin confirmar: si la biografía ya tiene ese link. No escribir "link en la bio" en los textos hasta que Lautaro lo confirme.
 - Actualización: la agenda de turnos de Google ya está conectada; la persona reserva en los horarios libres de Lautaro (30 minutos, por Google Meet). Las reservas de la agenda no dicen de dónde vino la persona: contar los eventos "Introducción Somos Cala" de Google Calendar y preguntarle a Lautaro el origen.
+
+## 29/12/2026 · Análisis diario (9:45)
+
+### Números
+| Pieza | Horas publicada | Alcance | Vistas | Me gusta | Comentarios | Envíos | Guardados | Tiempo medio visto |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Reel devolución del 30% | unas 12 | 7 | 8 | 1 | 0 | 1 (14,3% del alcance) | 0 | 6,6 s de 24,6 (27%) |
+
+- Es la única pieza de esta etapa: todavía no hay mediana ni día anterior. Referencia: mediana de alcance de julio, 4 (seis publicaciones).
+- Buffer no informa seguidores nuevos para este reel. En `metricas.csv` queda vacío, no en cero.
+- No hubo publicaciones con error. Los datos de Buffer son de las 8:37.
+
+### Lectura (hipótesis, con 7 personas no se concluye nada)
+- El límite hoy es el alcance: 7 personas. Un solo envío ya es 14,3%, así que los porcentajes todavía no sirven para decidir.
+
+### Cambios en Buffer (solo texto; video, placas, fecha y horario iguales)
+1. **1/1 12:30 · Carrusel del 30%** (`6b32ea1213c76ae062ff6765`)
+   - Antes: "Ya se puede pedir la devolución del 30% que pagaste con la tarjeta en 2026."
+   - Después: "¿Viste un recargo del 30% en el resumen de la tarjeta y no entendiste qué era?"
+   - Por qué: abría con el trámite, no con lo que le pasa a la persona, y decía "se puede pedir" sin aclarar que depende del caso. Se sumó CALMA, que estaba en la última placa pero no en el texto.
+   - Trámite releído en Dolarhoy (24/12), Blog del Contador (10/12) e iProfesional (24/12): pedido desde el 1/1/2027. El 31 de marzo por SiRADIG, de estas tres, solo lo dice Dolarhoy.
+2. **31/12 17:00 · Pagate primero** (`6b32ea126e77178542f7a27f`)
+   - Primera línea: igual ("Este año sí ahorro." ¿Cuántas veces te lo dijiste?).
+   - Antes: "No te falta voluntad. Te falta cambiar el orden". Después: "No es falta de voluntad" + "Si tenés algo de margen, probá al revés" + "Y si hoy no te alcanza, no es culpa tuya: primero va lo básico". Se sumó CALMA.
+   - Por qué: decía que el problema es solo de orden, y a mucha gente no le alcanza.
+
+### Cómo se decide
+- Los dos entran en la prueba 4, grupo "dolor". Se cuenta que además cambió el llamado a la acción, así que no separa una cosa de la otra.
+- Lectura del carrusel: 4/1, con guardados y envíos sobre alcance contra la mediana de carruseles. Lectura de Pagate primero: 3/1, con comentarios, envíos y guardados sobre alcance contra la mediana de reels.
+- Es una señal, no un cierre. Las cuatro pruebas siguen abiertas: ninguna llega a 5 piezas por grupo.
+
+### Para la tarea de los lunes y para Lautaro
+- Hay 8 borradores del lote 2 sin programar (31/12 al 6/1). Buffer permite 10 publicaciones programadas a la vez y hoy hay 10: se libera un lugar con cada una que sale. En `lotes/` figuran "para aprobar", así que falta el sí de Lautaro para programarlos. Hasta que se programen, desde el 31/12 sale 1 pieza por día, no 2, y eso sesga la prueba 3.
+- Borrador del 6/1 (`6b32ef4a7cf40506c85c4b5a`): dice "Muchas veces no es falta de plata, es falta de método". Va contra las reglas. Propuesta: "A veces no alcanza. Y a veces alcanza, pero no sabés en qué se fue. Mirarlo con alguien ayuda en los dos casos." Revisar si el video dice lo mismo.
+- Borrador del 1/1 19:30 y carrusel del 5/1 19:30 abren casi igual ("Si mañana dejás de cobrar..."). Conviene cambiar uno.
+- Borrador del 5/1 12:30: "Casi nunca se va en lo grande" es una afirmación sin fuente. Revisar.
+- Dolor 2 (me endeudo para vivir) sigue sin pieza y es de los más nombrados en las encuestas: candidato para el próximo lote.
