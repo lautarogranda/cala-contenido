@@ -34,7 +34,8 @@ Después copiar el archivo de `out/` a `videos/`.
 - Zona segura de anuncios Reels: el texto va entre y = 270 y y = 1248 (sin el 14% de arriba ni el 35% de abajo) y a más de 65 px de los costados.
 - El primer cuadro ya muestra el gancho.
 - Cierre estándar: "Escribinos CALMA por DM", sin firma. Tampoco firmar los textos con "Camil y Lautaro" (pedido de Lautaro, 29/12/2026).
-- Placas: sin número de página ("2 de 7").
+- Placas: sin número de página ("2 de 7") ni "Deslizá".
+- No decir "economistas" en el video ni en el texto de presentación.
 
 ## Reglas de contenido
 

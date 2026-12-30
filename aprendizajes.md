@@ -71,8 +71,13 @@ Texto que abre con un dolor contra texto que abre con el tema. Se decide por com
 - Aprobó rehacer la escena del video de presentación (6/1 19:30). Ahora dice: "A veces no alcanza. A veces falta orden. En los dos casos, lo miramos sin culpa." Queda en borrador hasta que Lautaro vea el resultado.
 
 ### 29/12, 20:00 · Pedidos de Lautaro (valen para todo lo nuevo)
-- Placas sin número de página ("2 de 7"). La tapa conserva "Deslizá".
-- Sin la firma "Camil y Lautaro" en cierres de video ni en textos. Se mantiene "Somos Camil y Lautaro, economistas" en la presentación, porque ahí es el contenido. Esto reemplaza la regla "Firmamos como personas" de `voz-y-tono.md`.
+- Placas sin número de página ("2 de 7") y sin "Deslizá" en la tapa.
+- Sin la firma "Camil y Lautaro" en cierres de video ni en textos. En la presentación (video y texto) queda "Somos Camil y Lautaro", sin "economistas". Esto reemplaza la regla "Firmamos como personas" de `voz-y-tono.md`.
 - Aprobó el video nuevo de presentación (6/1 19:30).
 - Se rehicieron las placas c02 a c07 y los videos 04, 05, 11, 12, 13 y 14. Solo cambió eso. Las dos piezas ya publicadas (28/12 y 29/12) quedan como estaban.
 - Textos corregidos el 29/12 a la noche: el del 1/1 19:30 pasó de "Si mañana dejás de cobrar, ¿cuántos meses aguantás?" a "¿Te despertás de noche pensando en las cuentas?" (dolor 7; el carrusel del 5/1 abría casi igual). En el del 5/1 12:30, "Casi nunca se va en lo grande" pasó a "Una parte se va en gastos hormiga", porque no había fuente.
+
+### 29/12, 21:40 · Lectura pedida por Lautaro: sin datos nuevos
+- Buffer todavía no trae métricas de las dos piezas del 29/12 (5 reglas, 12:35; 5 preguntas, 19:33). Las del reel del 30% siguen siendo las de las 8:37: 7 de alcance, 1 envío.
+- No se cambió nada por resultados: no hay con qué comparar. Primera lectura de las tres juntas: revisión del 30/12.
+- Hipótesis a mirar: el reel del 30% se vio en promedio 6,6 s de 24,6. Si con 5 reels la mediana queda en un tercio de la duración o menos, probar reels de unos 15 s con el dato útil antes del segundo 5.

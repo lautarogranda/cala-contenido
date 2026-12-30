@@ -133,8 +133,8 @@ def v3():
         T(W / 2, 1165, "¿Qué número te darías hoy?", F(SANS_B, 46), ARCILLA, 2.4, anchor="m"),
     ], head=False)
     e = Scene(3.6, TINTA, [
-        T(X, 640, "Somos Camil y Lautaro,", F(SERIF, 82), PAPEL, 0.05),
-        T(X, 740, "economistas.", F(SERIF, 82), PAPEL, 0.2),
+        T(X, 640, "Somos", F(SERIF, 104), PAPEL, 0.05),
+        T(X, 760, "Camil y Lautaro.", F(SERIF, 104), PAPEL, 0.2),
         T(X, 900, "Te ayudamos a ordenar tu plata.", F(SANS, 48), PMUTED, 1.0),
     ], head=False)
     f = Scene(4.4, PAPEL, [
