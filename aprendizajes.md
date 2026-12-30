@@ -81,3 +81,11 @@ Texto que abre con un dolor contra texto que abre con el tema. Se decide por com
 - Buffer todavía no trae métricas de las dos piezas del 29/12 (5 reglas, 12:35; 5 preguntas, 19:33). Las del reel del 30% siguen siendo las de las 8:37: 7 de alcance, 1 envío.
 - No se cambió nada por resultados: no hay con qué comparar. Primera lectura de las tres juntas: revisión del 30/12.
 - Hipótesis a mirar: el reel del 30% se vio en promedio 6,6 s de 24,6. Si con 5 reels la mediana queda en un tercio de la duración o menos, probar reels de unos 15 s con el dato útil antes del segundo 5.
+
+### 29/12, 22:30 · Los primeros segundos (prioridad de Lautaro)
+- El reel del 30% se vio 6,6 s de 24,6. Revisados los 10 reels que faltaban salir: la primera escena quedaba de 3 a 5 s casi quieta, lo útil llegaba en el segundo 4 a 6 y "Pagate primero" arrancaba con la pantalla vacía.
+- Se hicieron 10 versiones cortas (11 a 17 s) en `videos/cortos/`. FALTA EL SÍ DE LAUTARO para reemplazarlas en Buffer. Mientras tanto siguen las largas.
+- El video corto de gastos hormiga ya no dice "No suele irse en lo grande" (sin fuente).
+
+### Prueba 5: reel corto contra reel largo
+Se mide con segundos promedio vistos y con segundos promedio sobre duración (el corto parte con ventaja en el segundo número: mirar los dos). Largos de referencia: 30% y 5 reglas. Se decide con 5 cortos publicados; hay solo 2 largos, así que es una señal y no una prueba limpia.

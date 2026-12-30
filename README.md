@@ -43,3 +43,10 @@ Después copiar el archivo de `out/` a `videos/`.
 - Nunca instrumentos específicos, tasas ni promesas de rendimiento.
 - Los casos de ejemplo son ficticios y lo dicen en pantalla.
 - Los planes y precios salen de somoscala.lat; revisarlos antes de cada video que los mencione.
+
+## Los primeros segundos (pedido de Lautaro, 29/12/2026)
+
+- El primer cuadro ya tiene el gancho completo y legible: nunca una pantalla vacía ni media frase.
+- Algo cambia antes del segundo 1. Lo útil (el dato, la respuesta) llega antes del segundo 3.
+- Duración: de 11 a 17 segundos. Cortes secos, letra grande, una idea por pantalla.
+- `generador/cortos.py`: versiones cortas (`python3 cortos.py 11 render`), se guardan en `videos/cortos/`.
