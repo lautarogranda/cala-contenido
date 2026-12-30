@@ -7,14 +7,14 @@ Qué le duele a la gente con su plata, en sus palabras. Cada pieza arranca por U
 | # | Dolor | Cómo lo dice la gente | Dato | Prueba |
 | --- | --- | --- | --- | --- |
 | 1 | No llego | "Para el 20 ya no me queda nada" | 62,3% no llega al día 20 (67,7% en octubre); en ingresos medios, 51,2% (Zentrix, nov. 2026; releído el 29/12 en Los Andes y Conclusión, 20/12/2026: es una sola encuesta en dos medios y ninguno publica el tamaño de muestra) | 29/12 · 5 reglas |
-| 2 | Me endeudo para vivir | "Pago el súper con la tarjeta y la tarjeta con otra cosa" | 21% se endeudó porque el ingreso no cubre los gastos (UdeSA, 14/12/2026). Sobre el último resumen, 36% pagó el total y 18,4% solo el mínimo (Inteligencia Analítica, 2.252 casos de un universo focalizado, no representa a todo el país; Periodata/DIB, 3/9/2026) | sin usar |
-| 3 | No puedo ahorrar | "Este año sí ahorro" | Solo el 19% cubre gastos y guarda algo (UdeSA, 14/12/2026) | 31/12 · Pagate primero |
+| 2 | Me endeudo para vivir | "Pago el súper con la tarjeta y la tarjeta con otra cosa" | 21% se endeudó porque el ingreso no cubre los gastos (UdeSA, 14/12/2026; OJO: en ADNSUR no queda claro si es 21% de todos o del 36% que no llega. No usarlo hasta ver el informe). Sobre el último resumen, 36% pagó el total y 18,4% solo el mínimo (Inteligencia Analítica, 2.252 casos de un universo focalizado, no representa a todo el país; Periodata/DIB, 3/9/2026) | sin usar |
+| 3 | No puedo ahorrar | "Este año sí ahorro" | Solo el 19% cubre gastos y guarda algo; 38% llega justo y 36% no llega (UdeSA, 14/12/2026; detalle en ADNSUR, 15/12/2026) | 31/12 · Pagate primero |
 | 4 | Me da miedo mirar | "No abro el resumen para no ver el número" | Quien se angustia tiende a evitar el resumen y las deudas (El Cronista) | 30/12 · Resumen |
-| 5 | No sé en qué se va | "Trabajo todo el año y no sé dónde está la plata" | sin dato | 29/12 · 5 preguntas |
+| 5 | No sé en qué se va | "Trabajo todo el año y no sé dónde está la plata" | sin dato | 29/12 · 5 preguntas; 30/12 · Tu hora; 31/12 · Es poquito |
 | 6 | Peleamos por plata | "No podemos hablar del tema sin discutir" | sin dato | 2/1 · Pareja |
 | 7 | No duermo tranquilo | "Me despierto pensando en las cuentas" | 64% preocupado y 55% estresado (UdeSA y OSDE, dic. 2026) | sin usar |
-| 8 | Nadie me enseñó | "Me da vergüenza no entender" | 31% dice que le falta conocimiento (Mercer, 2025, muestra chica) | 1/1 · Paso a paso del 30% ("no entendí qué era ese recargo") |
-| 9 | Uso lo que tenía guardado | Sin cita textual: falta encontrarla | 54,2% de los hogares de ingresos medios gastó ahorros, vendió algo o pidió prestado en 2026; 37,4% en 2016 (Fundación Encuentro sobre EPH-INDEC; InfoPlatense, 26/12/2026). Una sola fuente: confirmar antes de usar | sin usar |
+| 8 | Nadie me enseñó | "Me da vergüenza no entender". También con las deudas: una entrevistada contó que sentía vergüenza, como si no supiera manejar su propia vida (paráfrasis; Courthouse News, 4/9/2026, en inglés) | 31% dice que le falta conocimiento (Mercer, 2025, muestra chica) | 1/1 · Paso a paso del 30% ("no entendí qué era ese recargo") |
+| 9 | Uso lo que tenía guardado | Sin cita textual: falta encontrarla | 54,2% de los hogares de ingresos medios (sin jubilados) usó ahorros, vendió algo, pidió prestado a familia o amigos, o recibió comida o ropa; en todos los hogares urbanos, 50,1% en el 2° trimestre de 2026 (Fundación Encuentro sobre EPH-INDEC; iProUP 23/12 y Prensa Mercosur 27/12/2026: mismo informe en dos medios). NO usar la comparación con 2016: el 37,4% es el total según iProUP y la clase media según Prensa Mercosur | sin usar |
 
 ## Reglas
 - Nombrar el dolor sin asustar, sin culpa y sin vergüenza. Calma siempre.

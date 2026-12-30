@@ -89,3 +89,41 @@ Texto que abre con un dolor contra texto que abre con el tema. Se decide por com
 
 ### Prueba 5: reel corto contra reel largo
 Se mide con segundos promedio vistos y con segundos promedio sobre duración (el corto parte con ventaja en el segundo número: mirar los dos). Largos de referencia: 30% y 5 reglas. Se decide con 5 cortos publicados; hay solo 2 largos, así que es una señal y no una prueba limpia.
+
+## 30/12/2026 · Análisis diario (9:45)
+
+### Números (Buffer, 8:37)
+| Pieza | Horas publicada | Alcance | Vistas | Me gusta | Comentarios | Envíos | Guardados | Tiempo medio visto |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Reel devolución del 30% (28/12) | unas 36 | 12 (ayer 7) | 15 | 1 | 0 | 1 (8,3%) | 0 | 6,3 s de 24,6 (26%) |
+| Reel 5 reglas (29/12 12:35) | unas 20 | 14 | 22 | 2 | 0 | 1 (7,1%) | 0 | 10,7 s de 31,4 (34%) |
+| Carrusel 5 preguntas (29/12 19:33) | unas 13 | 4 | 9 | 2 | 0 | 0 | 0 | no aplica |
+
+- Mediana de las tres: alcance 12, vistas 15, envíos sobre alcance 7,1%. Se compara piezas con distintas horas publicadas: la del carrusel puede subir.
+- Seguidores nuevos: 0 en el carrusel; en reels Buffer no lo informa. Ninguna publicación con error.
+
+### Lectura (hipótesis: son 3 piezas)
+- El freno sigue siendo el alcance. Los dos reels llegaron a más gente que los 4 seguidores del arranque; el carrusel, a 4. Si se repite, los reels traen gente nueva y los carruseles hablan con la que ya está.
+- "5 reglas" (dolor 1) retuvo más que "30%" (tema): 34% contra 26%. No prueba nada: son un reel de cada tipo y también cambia el video.
+- Cero comentarios y cero guardados. Con 14 personas alcanzadas, todavía no se puede juzgar el llamado a la acción.
+
+### Cambios en Buffer (solo texto; video, tapa, fecha y horario iguales)
+1. **30/12 19:30 · Tu plata en horas** (`6b32ea136e77178542f7a396`)
+   - Primera línea: igual ("Trabajás todo el mes y sentís que no te queda nada. ¿A qué se fueron esas horas?").
+   - Antes: sin CALMA. Después: "Y si querés ver con tus números en qué se te va el mes, escribinos CALMA por DM. La primera charla es gratuita y sin compromiso."
+   - Por qué: no le decía a nadie cómo seguir.
+2. **31/12 11:00 · Es poquito** (`6b32ef48f01cea63a0b91fb3`)
+   - Antes: "“Es poquito, ya fue.” ¿Y cuánto es en un año?"
+   - Después: "No compraste nada grande y la plata se fue igual. ¿Te pasa?" Sumó "A veces no alcanza, y no es culpa tuya" y CALMA.
+   - Por qué: abría con la frase del video, no con lo que siente la persona (dolor 5), y tampoco tenía CALMA.
+
+### Cómo se decide
+- "Es poquito" pasa al grupo "dolor" de la prueba 4. Lectura: 3/1, comentarios y envíos sobre alcance contra la mediana de reels.
+- "Tu plata en horas": lectura 2/1, comentarios sobre alcance contra la mediana de reels, y mensajes CALMA que cuente Lautaro. En los dos casos es una señal, no un cierre.
+- Carrusel contra reel (prueba 2): volver a mirar el alcance de "5 preguntas" el 31/12, con unas 38 horas.
+- Pruebas 1 a 5: abiertas, ninguna llega a 5 piezas por grupo.
+
+### Para la tarea de los lunes y para Lautaro
+- Sigue faltando el sí a las 10 versiones cortas de `videos/cortos/`. Los dos reels publicados se vieron 26% y 34% de su duración.
+- Frases sin fuente en piezas ya aprobadas: "casi nadie lo hace" (tapa del carrusel del 30/12 12:30) y "La segunda es la que casi nadie hace" (video de Pareja, 2/1). No repetirlas en lo nuevo; cambiarlas exige rehacer placa o video.
+- Programar borradores aprobados: hay seguimientos agendados desde el 30/12 a la noche. No se tocó.
