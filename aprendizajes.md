@@ -179,3 +179,11 @@ Se mide con segundos promedio vistos y con segundos promedio sobre duración (el
 - Frase sin fuente que sigue en pantalla: "La segunda es la que casi nadie hace" (video de Pareja, 2/1).
 - Próximo lote: una pieza propia para el dolor 2 y una para quien no se va de vacaciones (dolor 10).
 - Programación de los borradores del 4/1 al 6/1: hay seguimientos agendados para hoy a la tarde y el 1/1. No se tocó.
+
+### 31/12, 9:55 · Respuesta de Lautaro
+- Aprobó las versiones cortas. Reemplazadas en Buffer las 9 que faltaban salir; "Tu plata en horas" ya había salido en versión larga. Textos, fechas y horarios iguales. Esto cierra el pendiente anotado el 29/12, el 30/12 y hoy más arriba.
+- Programadas (6): Es poquito 31/12 11:00, Pagate primero 31/12 17:00, Fondo 1/1 19:30, Pareja 2/1 19:30, Tres señales 3/1 12:30, Sofi 4/1 19:30. En borrador con el video corto ya cargado (3): Gastos hormiga 5/1 12:30, Libros 6/1 12:30, Presentación 6/1 19:30; los programan los seguimientos agendados.
+- Se eligió de nuevo el cuadro de tapa: con la duración nueva, el de antes caía en la segunda escena en varias.
+- El video corto de Pareja ya no dice "casi nadie hace" (sin fuente).
+- Mensajes CALMA del 28 al 31/12: 0, según Lautaro. Charlas: no lo dijo. Con 37 de alcance sumado en 5 piezas, 0 no alcanza para juzgar el llamado a la acción: primero hace falta que lo vea más gente.
+- Prueba 5: largos de referencia, 3 (30%, 5 reglas, Tu plata en horas; mediana 6,4 s y 26% de la duración). El primer corto es Es poquito. Se decide con 5 cortos publicados: el quinto sale el 3/1 12:30, lectura el 5/1.
