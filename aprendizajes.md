@@ -127,3 +127,55 @@ Se mide con segundos promedio vistos y con segundos promedio sobre duración (el
 - Sigue faltando el sí a las 10 versiones cortas de `videos/cortos/`. Los dos reels publicados se vieron 26% y 34% de su duración.
 - Frases sin fuente en piezas ya aprobadas: "casi nadie lo hace" (tapa del carrusel del 30/12 12:30) y "La segunda es la que casi nadie hace" (video de Pareja, 2/1). No repetirlas en lo nuevo; cambiarlas exige rehacer placa o video.
 - Programar borradores aprobados: hay seguimientos agendados desde el 30/12 a la noche. No se tocó.
+
+## 31/12/2026 · Análisis diario (9:45)
+
+### Números (Buffer, 8:38)
+| Pieza | Horas publicada | Alcance | Vistas | Me gusta | Comentarios | Envíos | Guardados | Tiempo medio visto |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Reel devolución del 30% (28/12) | unas 60 | 12 (ayer 12) | 15 | 1 | 0 | 1 (8,3%) | 0 | 6,3 s de 24,6 (26%) |
+| Reel 5 reglas (29/12 12:35) | unas 44 | 15 (ayer 14) | 23 | 2 | 0 | 1 (6,7%) | 0 | 10,2 s de 31,4 (32%) |
+| Carrusel 5 preguntas (29/12 19:33) | unas 37 | 5 (ayer 4) | 10 | 2 | 0 | 0 | 0 | no aplica |
+| Carrusel resumen de la tarjeta (30/12 12:35) | unas 20 | 2 | 9 | 0 | 0 | 0 | 0 | no aplica |
+| Reel tu plata en horas (30/12 19:33) | unas 13 | 3 | 5 | 0 | 0 | 0 | 0 | 6,4 s de 24,8 (26%) |
+
+- Mediana de las cinco: alcance 5, vistas 10, envíos sobre alcance 0%. No sirve compararla con la de ayer (12, con tres piezas): entraron dos piezas nuevas con pocas horas.
+- Seguidores nuevos: 0 en los dos carruseles; en reels Buffer no lo informa. Ninguna publicación con error.
+
+### Balance de la semana (28 al 31/12, 5 piezas)
+- 62 vistas, 5 me gusta, 2 envíos, 0 comentarios, 0 guardados. La suma de alcances da 37, pero puede repetir personas.
+- Mensajes CALMA y charlas: no se ven desde Buffer. Preguntado a Lautaro.
+
+### Lectura (hipótesis: son 5 piezas)
+- El freno es el alcance, y las dos piezas de ayer salieron más bajas. A horas parecidas: con unas 20 horas, "5 reglas" tenía 14 y "Resumen" 2; con unas 12 a 13 horas, el reel del 30% tenía 7 y "Tu plata en horas" 3. Puede ser el tema, el formato o la semana de fiestas: no se puede separar.
+- Las piezas casi no crecen después del primer día (12→12, 14→15, 4→5). Leer cada pieza a las 24 horas ya da una idea bastante cercana.
+- Los tres reels se vieron entre 26% y 32%. Los textos nuevos no pueden arreglar eso: es el video.
+- Dolor en la primera línea no alcanzó: "Resumen" y "Tu plata en horas" abrían con dolor y quedaron abajo. Tampoco lo descarta, porque el texto se lee después de frenar en la imagen.
+
+### Cambios en Buffer (solo texto y hashtags; video, placas, tapa, fecha y horario iguales; releídos, siguen programados)
+1. **3/1 12:30 · Tres señales** (`6b32ef4913c76ae062016ec5`)
+   - Antes: "Tres señales de que tu plata se escapa:"
+   - Después: "Pagaste el mínimo de la tarjeta “solo por este mes”. Y al mes siguiente, otra vez. ¿Te suena?"
+   - Además: "Quiere decir que falta mirarlo" pasó a "A veces no alcanza, y no es culpa tuya. Y a veces ayuda ver en qué se va". Se sumó un comentario fácil de contestar (1, 2 o 3) y CALMA, que no estaba.
+   - Hashtags: antes #finanzaspersonales #ahorro #presupuesto #educacionfinanciera; ahora #tarjetadecredito #deudas #finanzaspersonales #llegarafindemes.
+   - Por qué: abría con el título y ponía todo en falta de control. Es la primera pieza que abre con el dolor 2.
+2. **2/1 12:30 · Vacaciones** (`6b32ef49f01cea63a0b91fb4`)
+   - Antes: "Las mejores vacaciones son las que no seguís pagando en junio."
+   - Después: "¿Volviste de vacaciones y seguiste pagando las cuotas hasta junio?"
+   - Además: una línea para quien no se va ("Y si este verano no te alcanza para irte, no sos la única persona a la que le pasa...") y pedido de guardado.
+   - Por qué: hablaba solo de quien viaja, y en una encuesta de diciembre 75% dijo que no se va porque no le alcanza (dolor 10). El dato no está en el texto.
+
+### Cómo se decide
+- Los dos pasan al grupo "dolor" de la prueba 4.
+- Tres señales: lectura el 5/1, comentarios y envíos sobre alcance contra la mediana de reels. Señal buena: 1 comentario o más (hoy hay cero en toda la cuenta).
+- Vacaciones: lectura el 4/1, guardados y envíos sobre alcance contra la mediana de carruseles (hoy 0%).
+- Cambian varias cosas a la vez, así que es una señal, no un cierre.
+- Prueba 2 (formato): reels 3 piezas, mediana de alcance 12; carruseles 2 piezas, 3,5. Prueba 1 (turno): mediodía 2 piezas, 8,5; tarde 3 piezas, 5. Abiertas, igual que la 3, la 4 y la 5.
+- Corrección a la prueba 5: ya son 3 los reels largos de referencia, no 2.
+
+### Para la tarea de los lunes y para Lautaro
+- Sigue faltando el sí a las 10 versiones cortas de `videos/cortos/`. "Pagate primero" (hoy 17:00) arranca con la pantalla vacía en la versión larga.
+- No sacar conclusiones de temas hasta pasar las fiestas.
+- Frase sin fuente que sigue en pantalla: "La segunda es la que casi nadie hace" (video de Pareja, 2/1).
+- Próximo lote: una pieza propia para el dolor 2 y una para quien no se va de vacaciones (dolor 10).
+- Programación de los borradores del 4/1 al 6/1: hay seguimientos agendados para hoy a la tarde y el 1/1. No se tocó.
