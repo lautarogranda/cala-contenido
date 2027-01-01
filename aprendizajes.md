@@ -187,3 +187,53 @@ Se mide con segundos promedio vistos y con segundos promedio sobre duración (el
 - El video corto de Pareja ya no dice "casi nadie hace" (sin fuente).
 - Mensajes CALMA del 28 al 31/12: 0, según Lautaro. Charlas: no lo dijo. Con 37 de alcance sumado en 5 piezas, 0 no alcanza para juzgar el llamado a la acción: primero hace falta que lo vea más gente.
 - Prueba 5: largos de referencia, 3 (30%, 5 reglas, Tu plata en horas; mediana 6,4 s y 26% de la duración). El primer corto es Es poquito. Se decide con 5 cortos publicados: el quinto sale el 3/1 12:30, lectura el 5/1.
+
+## 1/1/2027 · Análisis diario (9:45)
+
+### Números (Buffer, 8:38)
+| Pieza | Horas publicada | Alcance | Vistas | Me gusta | Comentarios | Envíos | Guardados | Tiempo medio visto |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Reel devolución del 30% (28/12) | unas 84 | 12 (ayer 12) | 15 | 1 | 0 | 1 (8,3%) | 0 | 6,3 s de 24,6 (26%) |
+| Reel 5 reglas (29/12 12:35) | unas 68 | 15 (ayer 15) | 23 | 2 | 0 | 1 (6,7%) | 0 | 10,2 s de 31,4 (32%) |
+| Carrusel 5 preguntas (29/12 19:33) | unas 61 | 5 (ayer 5) | 10 | 2 | 0 | 0 | 0 | no aplica |
+| Carrusel resumen de la tarjeta (30/12 12:35) | unas 44 | 2 (ayer 2) | 9 | 0 | 0 | 0 | 0 | no aplica |
+| Reel tu plata en horas (30/12 19:33) | unas 37 | 3 (ayer 3) | 5 | 0 | 0 | 0 | 0 | 7,3 s de 24,8 (29%) |
+| Reel corto es poquito (31/12 11:14) | unas 21 | 6 | 6 | 0 | 0 | 0 | 0 | 8,7 s de 13,7 (63%) |
+| Reel corto pagate primero (31/12 17:11) | unas 15 | 3 | 4 | 0 | 0 | 0 | 0 | 7,8 s de 11,9 (65%) |
+
+- Mediana de las siete: alcance 5 (ayer 5, con cinco piezas), vistas 9, envíos sobre alcance 0%.
+- Seguidores nuevos: 0 en los carruseles; en reels Buffer no lo informa. Ninguna publicación con error.
+
+### Lectura (hipótesis: son 7 piezas)
+- Ninguna pieza vieja sumó una sola persona desde ayer. Lo que no llega el primer día, hasta ahora, no llega después.
+- Las dos piezas nuevas alcanzaron 6 y 3 personas, cero interacción. El freno sigue siendo el alcance. Con 3 a 6 personas por pieza, retocar textos casi no se puede medir: hace falta que alguien reparta las piezas.
+- Cortos contra largos: se vieron 63% y 65% contra 26% a 32%. El porcentaje favorece al corto por construcción. En segundos la ventaja es chica: mediana 8,2 contra 7,3, y el mejor sigue siendo un largo (5 reglas, 10,2). Son 4 y 6 vistas: señal, no conclusión.
+
+### Cambios en Buffer (solo texto y hashtags; video, placas, tapa, fecha y horario iguales; releídos, siguen programados)
+1. **4/1 12:30 · Tu presupuesto en 15 minutos** (`6b32ef491d477da4c74f130c`)
+   - Antes: "Primer lunes del año: 15 minutos y tenés tu presupuesto."
+   - Después: "Cobrás, y a mitad de mes ya estás contando lo que queda. ¿Te pasa?" (dolor 1)
+   - Además: explica para qué sirve el número por semana y suma "si después de lo básico no queda nada, no es culpa tuya: este mes salteá el paso del ahorro". El guardado pasó de "hacelo hoy" a "para el día que cobres".
+   - Hashtags: #ahorro pasó a #llegarafindemes.
+   - Por qué: abría con el tema y daba por hecho que a todos les sobra algo.
+2. **5/1 12:30 · Gastos hormiga** (`6b32ef4a7cf40506c85c4a8f`)
+   - Antes: "¿A dónde se va tu sueldo?"
+   - Después: "Mirás la cuenta y pensás: “¿tanto gasté?”. Y no te acordás en qué." (dolor 5)
+   - Además: "A veces no alcanza, y ningún café lo explica", la opción "empezá por hoy" y CALMA, que no estaba en el texto. Salió "Lo que no se mide, no se puede ordenar" (queda en el video). Sigue el "voy".
+   - Hashtags: #ahorro pasó a #llegarafindemes.
+   - Por qué: repetía la frase del video y no decía cómo seguir.
+
+### Cómo se decide
+- Los dos pasan al grupo "dolor" de la prueba 4.
+- Presupuesto: lectura el 6/1, guardados y envíos sobre alcance contra la mediana de carruseles (hoy 0%). Señal buena: 1 guardado o más.
+- Gastos hormiga: lectura el 7/1, comentarios sobre alcance contra la mediana de reels (hoy 0%). Señal buena: 1 comentario o más.
+- Prueba 1 (turno): mediodía 3 piezas, mediana de alcance 6; tarde 4 piezas, 4. Prueba 2 (formato): reels 5 piezas, 6; carruseles 2 piezas, 3,5. Prueba 5: 2 cortos de 5. Ninguna llega a 5 por grupo, así que siguen todas abiertas.
+
+### Trámite del 30% (sale hoy 12:30): controlado, sin cambios
+- Releído en Turismo y Derecho (30/12), MDZ (24/12) e Infoplatense (25/12): pedidos desde el 1/1/2027, uno por mes, en "Devolución de percepciones"; SiRADIG hasta el 31/3/2027; inscriptos, en la declaración jurada. Diciembre aparece hacia el 12 o 13 de enero. Coincide con las placas. Queda resuelta la duda del 29/12: el 31 de marzo lo dicen las tres. No se consultó la web de ARCA.
+
+### Para la tarea de los lunes y para Lautaro
+- Pedido a Lautaro: que él y Camil compartan a sus historias personales el reel de hoy 19:30 (Fondo). Si lo hacen, comparar su alcance el 3/1 contra la mediana de reels (6). Si no lo confirma, no atribuirle nada.
+- Alternativa que necesita su sí: invitarlos como colaboradores desde Buffer en una pieza, así aparece también en sus perfiles.
+- Próximo lote: seguir con reels de 11 a 17 s. Pieza propia para el dolor 2, con dos fuentes ya confirmadas (ver `dolores.md`).
+- Cola de Buffer llena (10). Siguen en borrador Libros y Presentación, las dos del 6/1; los programan los seguimientos agendados.
