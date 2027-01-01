@@ -237,3 +237,6 @@ Se mide con segundos promedio vistos y con segundos promedio sobre duración (el
 - Alternativa que necesita su sí: invitarlos como colaboradores desde Buffer en una pieza, así aparece también en sus perfiles.
 - Próximo lote: seguir con reels de 11 a 17 s. Pieza propia para el dolor 2, con dos fuentes ya confirmadas (ver `dolores.md`).
 - Cola de Buffer llena (10). Siguen en borrador Libros y Presentación, las dos del 6/1; los programan los seguimientos agendados.
+
+### 1/1/2027, 19:50 · Programación completa hasta el 6/1
+- Programadas las dos que faltaban: Libros (6/1 12:30) y Presentación (6/1 19:30), con el video corto. No quedan borradores aprobados pendientes ni seguimientos de programación. No hay nada programado después del 6/1.
