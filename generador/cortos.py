@@ -166,7 +166,26 @@ def c03():
         T(W / 2, 990, "De 0 a 100, ¿qué número", F(SERIF, 76), TINTA, .4, anchor="m"), T(W / 2, 1085, "te darías hoy?", F(SERIF, 76), TINTA, .4, anchor="m")]),
       fin("La primera charla, gratis.")]
 
-CORTOS = {"11": (c11, "tu_hora"), "14": (c14, "es_poquito"), "2": (c02, "pagate_primero"), "4": (c04, "fondo_tranquilidad"), "12": (c12, "pareja"), "13": (c13, "tres_senales"),
+def c15():
+    return [E(2.0, TINTA, [
+        T(X, 460, "3:14 a. m.", F(SERIF_B, 170), PAPEL, N),
+        T(X, 660, "Y vos, haciendo", F(SERIF, 116), PAPEL, N), T(X, 795, "cuentas en", F(SERIF, 116), PAPEL, N), T(X, 930, "la cabeza.", F(SERIF, 116), PAPEL, N),
+        T(X, 1080, "¿Te pasa?", F(SERIF_B, 100), PAPEL, .5)]),
+      E(2.4, PAPEL, [
+        T(X, 500, "Pasalas", F(SERIF, 150), TINTA, N), T(X, 660, "a un papel.", F(SERIF_B, 150), TINTA, N),
+        T(X, 860, "Son tres números.", F(SERIF, 100), TINTA, .5)]),
+      E(4.6, PAPEL, [
+        eb(400, "ANOTÁ"),
+        *item(560, "Cuánta plata tenés hoy", N, F(SANS, 56), "check"),
+        *item(700, "Qué vence esta semana", .6, F(SANS, 56), "check"),
+        *item(840, "Cuánto falta o cuánto queda", 1.2, F(SANS, 56), "check"),
+        T(X, 1030, "El resto del mes", F(SERIF, 80), TINTA, 2.1), T(X, 1135, "puede esperar a mañana.", F(SERIF, 80), TINTA, 2.1)]),
+      E(3.0, TINTA, [
+        T(X, 500, "No hace aparecer", F(SERIF, 104), PAPEL, N), T(X, 625, "la plata.", F(SERIF, 104), PAPEL, N),
+        T(X, 840, "Te dice por dónde", F(SERIF_B, 104), PAPEL, .5), T(X, 965, "empezar.", F(SERIF_B, 104), PAPEL, .5)]),
+      fin("¿Lo miramos juntos?")]
+
+CORTOS = {"15": (c15, "tres_de_la_manana"), "11": (c11, "tu_hora"), "14": (c14, "es_poquito"), "2": (c02, "pagate_primero"), "4": (c04, "fondo_tranquilidad"), "12": (c12, "pareja"), "13": (c13, "tres_senales"),
           "5": (c05, "caso_sofi"), "1": (c01, "gastos_hormiga"), "8": (c08, "libros"), "3": (c03, "presentacion")}
 if __name__ == "__main__":
     for d in ("prev", "out", "work"): os.makedirs(d, exist_ok=True)
