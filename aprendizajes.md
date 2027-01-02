@@ -262,7 +262,7 @@ Se mide con segundos promedio vistos y con segundos promedio sobre duración (el
 ### Lectura (hipótesis: una sola pieza se despegó)
 - Fondo llegó a 46 personas en 13 horas: unas 9 veces la mediana y el triple de la segunda (15). Trae el primer guardado de la cuenta.
 - NO se sabe por qué. Puede ser el gancho del video ("Si mañana dejás de cobrar, ¿cuántos meses aguantás?"), que ese día se pidió a Lautaro y Camil compartirla en sus historias, o azar. Sin esa respuesta no se atribuye nada.
-- Más gente, menos tiempo: 4,5 s, el promedio en segundos más bajo de todos los reels. A 4,5 s van por la segunda pantalla ("3 a 6 meses"); la lista de gastos, que empieza en el segundo 5,2, la mayoría de las vistas no llega a verla.
+- Más gente, menos tiempo: 4,5 s, el promedio en segundos más bajo de todos los reels. A 4,5 s van por la segunda pantalla ("3 a 6 meses"); la lista de gastos, que empieza en el segundo 5,2, queda después del promedio: es probable que mucha gente no la vea.
 - 46 personas y cero me gusta, comentarios y envíos: el alcance solo no alcanza. Es la primera pieza con gente suficiente para empezar a mirar el llamado a la acción.
 - Lectura pendiente de "Tu plata en horas" (tocaba hoy): 3 de alcance, 0 comentarios. El texto con CALMA no se pudo evaluar por falta de alcance.
 
