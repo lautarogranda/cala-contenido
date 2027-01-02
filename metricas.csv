@@ -15,3 +15,12 @@ fecha,id,titulo,formato,dolor,turno,publicado,alcance,vistas,me_gusta,comentario
 2027-01-01,6b32ea136e77178542f7a396,Tu plata en horas,reel,5 No sé en qué se va,tarde,2026-12-30 19:33,3,5,0,0,0,0,,0.49,7.28,0.0,0.0,0.0
 2027-01-01,6b32ef48f01cea63a0b91fb3,Es poquito,reel,5 No sé en qué se va,mediodía,2026-12-31 11:14,6,6,0,0,0,0,,1.01,8.68,0.0,0.0,0.0
 2027-01-01,6b32ea126e77178542f7a27f,Pagate primero,reel,3 No puedo ahorrar,tarde,2026-12-31 17:11,3,4,0,0,0,0,,0.52,7.76,0.0,0.0,0.0
+2027-01-02,6b32ee4f87798c4a5e6147f4,La devolución del 30%,reel,sin dolor (tema),tarde,2026-12-28 20:19,12,15,1,0,1,0,,1.69,6.32,0.0833,0.0,0.0
+2027-01-02,6b14062bf3705dcc30deb90c,5 reglas de plata,reel,1 No llego,mediodía,2026-12-29 12:35,15,23,2,0,1,0,,3.22,10.16,0.0667,0.0,0.0
+2027-01-02,6b32ea10b998d6803b06152b,Cerrá tu 2026 con 5 preguntas,carrusel,5 No sé en qué se va,tarde,2026-12-29 19:33,5,10,2,0,0,0,0,,,0.0,0.0,0.0
+2027-01-02,6b32ef487cf40506c85c4a8c,5 cosas del resumen de la tarjeta,carrusel,4 Me da miedo mirar,mediodía,2026-12-30 12:35,2,9,0,0,0,0,0,,,0.0,0.0,0.0
+2027-01-02,6b32ea136e77178542f7a396,Tu plata en horas,reel,5 No sé en qué se va,tarde,2026-12-30 19:33,3,5,0,0,0,0,,0.49,7.28,0.0,0.0,0.0
+2027-01-02,6b32ef48f01cea63a0b91fb3,Es poquito,reel,5 No sé en qué se va,mediodía,2026-12-31 11:14,6,6,0,0,0,0,,1.01,8.68,0.0,0.0,0.0
+2027-01-02,6b32ea126e77178542f7a27f,Pagate primero,reel,3 No puedo ahorrar,tarde,2026-12-31 17:11,3,4,0,0,0,0,,0.52,7.76,0.0,0.0,0.0
+2027-01-02,6b32ea1213c76ae062ff6765,Devolución del 30% paso a paso,carrusel,8 Nadie me enseñó,mediodía,2027-01-01 12:34,2,6,0,0,0,0,0,,,0.0,0.0,0.0
+2027-01-02,6b32ef49b998d6803b086481,Fondo de tranquilidad,reel,7 No duermo tranquilo,tarde,2027-01-01 19:33,46,62,0,0,0,1,,3.85,4.53,0.0,0.0217,0.0

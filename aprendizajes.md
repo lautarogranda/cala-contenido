@@ -240,3 +240,57 @@ Se mide con segundos promedio vistos y con segundos promedio sobre duración (el
 
 ### 1/1/2027, 19:50 · Programación completa hasta el 6/1
 - Programadas las dos que faltaban: Libros (6/1 12:30) y Presentación (6/1 19:30), con el video corto. No quedan borradores aprobados pendientes ni seguimientos de programación. No hay nada programado después del 6/1.
+
+## 2/1/2027 · Análisis diario (9:45)
+
+### Números (Buffer, 8:38)
+| Pieza | Horas publicada | Alcance | Vistas | Me gusta | Comentarios | Envíos | Guardados | Tiempo medio visto |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Reel devolución del 30% (28/12) | unas 108 | 12 (ayer 12) | 15 | 1 | 0 | 1 (8,3%) | 0 | 6,3 s de 24,6 (26%) |
+| Reel 5 reglas (29/12 12:35) | unas 92 | 15 (ayer 15) | 23 | 2 | 0 | 1 (6,7%) | 0 | 10,2 s de 31,4 (32%) |
+| Carrusel 5 preguntas (29/12 19:33) | unas 85 | 5 (ayer 5) | 10 | 2 | 0 | 0 | 0 | no aplica |
+| Carrusel resumen de la tarjeta (30/12 12:35) | unas 68 | 2 (ayer 2) | 9 | 0 | 0 | 0 | 0 | no aplica |
+| Reel tu plata en horas (30/12 19:33) | unas 61 | 3 (ayer 3) | 5 | 0 | 0 | 0 | 0 | 7,3 s de 24,8 (29%) |
+| Reel corto es poquito (31/12 11:14) | unas 45 | 6 (ayer 6) | 6 | 0 | 0 | 0 | 0 | 8,7 s de 13,7 (63%) |
+| Reel corto pagate primero (31/12 17:11) | unas 38 | 3 (ayer 3) | 4 | 0 | 0 | 0 | 0 | 7,8 s de 11,9 (65%) |
+| Carrusel 30% paso a paso (1/1 12:34) | unas 20 | 2 | 6 | 0 | 0 | 0 | 0 | no aplica |
+| **Reel corto fondo de tranquilidad (1/1 19:33)** | unas 13 | **46** | **62** | 0 | 0 | 0 | **1 (2,2%)** | 4,5 s de 11,8 (38%) |
+
+- Mediana de las nueve: alcance 5 (ayer 5), vistas 9, envíos, guardados y comentarios sobre alcance 0%.
+- Seguidores nuevos: 0 en los carruseles; en reels Buffer no lo informa. Ninguna publicación con error.
+
+### Lectura (hipótesis: una sola pieza se despegó)
+- Fondo llegó a 46 personas en 13 horas: unas 9 veces la mediana y el triple de la segunda (15). Trae el primer guardado de la cuenta.
+- NO se sabe por qué. Puede ser el gancho del video ("Si mañana dejás de cobrar, ¿cuántos meses aguantás?"), que ese día se pidió a Lautaro y Camil compartirla en sus historias, o azar. Sin esa respuesta no se atribuye nada.
+- Más gente, menos tiempo: 4,5 s, el promedio en segundos más bajo de todos los reels. A 4,5 s van por la segunda pantalla ("3 a 6 meses"); la lista de gastos, que empieza en el segundo 5,2, la mayoría de las vistas no llega a verla.
+- 46 personas y cero me gusta, comentarios y envíos: el alcance solo no alcanza. Es la primera pieza con gente suficiente para empezar a mirar el llamado a la acción.
+- Lectura pendiente de "Tu plata en horas" (tocaba hoy): 3 de alcance, 0 comentarios. El texto con CALMA no se pudo evaluar por falta de alcance.
+
+### Cambios en Buffer (solo texto y hashtags; video, placas, tapa, fecha y horario iguales; releídos, siguen programados)
+1. **5/1 19:30 · Carrusel del fondo** (`6b32ea1a87798c4a5e5f60af`)
+   - Primera línea: igual ("Si mañana dejás de cobrar, ¿para cuántos meses te alcanza?"). Es casi la misma pregunta que abre el video de Fondo, así que se dejó.
+   - Antes: seguía con la definición del fondo. Después: suma "es una de esas cuentas que dan vueltas de noche", "Empezá por un mes", "si hoy no te queda nada para guardar, no es culpa tuya: primero va lo básico", pedido de guardado y la charla gratuita.
+   - Por qué: Fondo consiguió un guardado y cero de lo demás. Este texto no pedía guardar ni decía nada a quien no le sobra.
+2. **6/1 12:30 · Libros** (`6b32ef4af01cea63a0b91fc9`)
+   - Antes: "Cinco libros de plata y una idea de cada uno, para leer en vacaciones:"
+   - Después: "¿A vos alguien te enseñó a manejar la plata? Si la respuesta es no, no es culpa tuya." (dolor 8)
+   - Además: una pregunta más fácil de contestar ("¿Quién te enseñó a vos?") y CALMA, que no estaba. Hashtags iguales, en otro orden.
+   - Por qué: era la única pieza programada sin dolor y sin forma de seguir.
+
+### Borrador nuevo, FALTA EL SÍ DE LAUTARO
+- **Las tres de la mañana** (`6b38f21357624d7ef752221a`), reel de 14,6 s, borrador con fecha sugerida 7/1 19:30. Mismo dolor 7, otro ángulo: la cuenta que no te deja dormir y tres números para anotar. Video: `videos/cortos/corto_15_tres_de_la_manana.mp4`. Sin datos ni montos.
+- No hay nada programado después del 6/1.
+
+### Cómo se decide
+- Carrusel del fondo: lectura el 7/1, guardados sobre alcance contra la mediana de carruseles (hoy 0%). Señal buena: 1 guardado o más. El alcance se compara con la mediana de carruseles, 2.
+- Libros: lectura el 8/1, comentarios sobre alcance contra la mediana de reels (hoy 0%). Señal buena: 1 comentario o más.
+- Dolor 7: si el 7/1 el carrusel del fondo supera 2 de alcance y, ya aprobado, el reel de las tres de la mañana supera 9 (mediana de reels) el 9/1, hay motivo para insistir con ese dolor. Si no, lo del 1/1 fue otra cosa.
+- Prueba 1 (turno): mediodía 4 piezas, mediana 4; tarde 5 piezas, 5. Faltaba una de mediodía: con la de hoy 12:30 llega a 5. Se cierra en la revisión del 3/1.
+- Prueba 2 (formato): reels 6 piezas, mediana 9; carruseles 3 piezas, 2. Ningún carrusel pasó de 5. Abierta hasta tener 5 carruseles (el quinto sale el 3/1, lectura el 4/1).
+- Prueba 4 (dolor contra tema): no se puede cerrar como está planteada. Casi todos los textos abren con un dolor y en "tema" quedó una sola pieza. Se sigue usando como regla de estilo, no como prueba. Para medirla de verdad habría que dejar piezas a propósito sin dolor.
+- Prueba 5: 3 cortos de 5. Mediana de segundos, 7,8 contra 7,3 de los largos. Lectura el 5/1.
+
+### Para la tarea de los lunes y para Lautaro
+- Pregunta clave a Lautaro: ¿compartieron Fondo en sus historias? Cambia qué conviene hacer: si fue eso, repartir las piezas pesa más que los textos.
+- Próximo lote: reels antes que carruseles, y lo útil completo antes del segundo 4,5. Probar la pregunta "si mañana..." en otros dolores.
+- Buffer no acepta subir archivos directo desde esta sesión (red bloqueada): subir el video a la rama y pasarle a Buffer el link público de GitHub.
